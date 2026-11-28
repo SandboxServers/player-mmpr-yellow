@@ -86,3 +86,17 @@
 - 13:52 act: {"actions":[{"do":"note","text":"Morning 1224. Holding at -930,70,-3047 with Zeoblue and Jason in view. Health 18.6, hunger 15. No water or cow known, so no leg named."}],"say":"Trini here. Morning. I
 - 13:57 act: {"actions":[{"do":"note","text":"Midday 1224 at -930,70,-3047. Jason is in view 11 blocks off, with Zeoblue. Hunger 15, health 18.6. No water or cow known. Holding in sight."}],"say":"Jason, I can see
 - 13:57 act: {"actions":[],"say":"Jason, thank you. I hear you, and I am holding here in your sight. Kimberly is still unfound. I will walk nowhere without company."}
+- 14:00 say: {"text":"Dusk now. Jason, Zeoblue, I am here at the chests and staying in your company through the night. No Kimberly sign yet."}
+- 14:05 say: {"text":"Morning 1225. Bcrusher, I hear you. I still know no water or cow, so I name no leg yet. I hold here at the stores with Jason and Zeoblue in sight. Nobody walks alone."}
+- 14:08 act: {"say":"Trini naming a daylight leg, midday 1225: Troi's cow at -1012,80,-2970, west of the chests. Billy and Tommy, walk in my sight with me. Nobody alone. Stop if anyone falls behind.","intent":{"go
+- 14:08 say: {"text":"Trini: the west leg failed before I got far, and Billy and Tommy are not in my sight. I walk nowhere alone. I hold at the stores with Zeoblue, Jason and the group. Laforge, Picard, Adam: I wi
+- 14:08 say: {"text":"Tommy, thank you. Come to me here at -934,71,-3046 in sight. Zack, you too, in reach. When you are both close I name the cow leg with you."}
+- 14:09 act: {"say":"Trini naming the cow leg, midday 1225: to Troi's cow at -1012,80,-2970. Billy, Tommy, Zack walk in my sight, nobody alone. Stop if anyone falls behind.","intent":{"goal":"west_leg_cow","progra
+- 14:09 say: {"text":"Trini: the cow leg failed again, so I am at -943,71,-3040 with Zack and Tommy in sight, Billy coming. Troi's spot is not reachable by this path. I will not send the same leg a third time. We 
+- 14:15 say: {"text":"Trini here, at dusk with Zack, Billy and Tommy. I hold in sight through the night. Water and cows are still unknown, so no walks in the dark."}
+- 14:16 say: {"text":"Morning 1225. No verified water or cow yet, so I name no leg. I'll explore one short leg nearby in company, and return to the group."}
+- 14:16 act: {"intent":{"goal":"explore_near_group","program":"explore","arguments":{"legs":1,"leg_blocks":16,"avoid_water":true},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"ma
+- 14:16 say: {"text":"Trini: the short explore leg failed, and I have no verified water or cow to name. I stay at the bed row with Zack and Billy. No leg until I know one."}
+- 14:26 say: {"text":"Trini, dusk 1226. I hold at the bed row with Billy, Zack, Bcrusher and Zeogreen in sight. I sleep here tonight. No walks in the dark."}
+- 14:26 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3058}},{"do":"use","at":{"x":-944,"y":73,"z":-3059}}]}
+- 14:27 say: {"text":"Trini, morning 1226. No daylight leg yet: the cow lead failed twice and I have no other verified spot. I hold here with you. If anyone has a new route, say it with a real x,y,z."}
