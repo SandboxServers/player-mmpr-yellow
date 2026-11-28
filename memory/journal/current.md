@@ -32,3 +32,4 @@
 - 16:23 act: {"actions":[],"say":"Billy, I have no real x,y,z for water or cows, so I cannot name a leg yet. I will not guess. Holding here in company; I will name one the moment I have coordinates."}
 - 16:27 act: {"actions":[],"say":"Troi, I have no bed of my own to give, and I do not know which beds in the row are free. Please ask the group at dusk, and stay in our sight until then. Morning 1232, I am holding
 - 16:28 act: {"actions":[],"say":"Troi, I hear you. Stay in sight and ask the row at dusk about a spare bed. Jason, Billy, Zeoblue, I am holding here with you."}
+- 16:28 act: {"actions":[],"say":"Zeopink, thank you. I have no real water or cow coordinates yet, so no leg is named. We hold at the row until one is known."}
