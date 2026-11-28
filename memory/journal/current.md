@@ -101,3 +101,5 @@
 - 14:26 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3058}},{"do":"use","at":{"x":-944,"y":73,"z":-3059}}]}
 - 14:27 say: {"text":"Trini, morning 1226. No daylight leg yet: the cow lead failed twice and I have no other verified spot. I hold here with you. If anyone has a new route, say it with a real x,y,z."}
 - 14:35 say: {"text":"Tommy, I'm glad you're here. I have no verified water or cow yet, so I won't name a leg until we know one. Stay near the bed row with us; we'll go together when we do."}
+- 14:40 act: {"actions":[{"do":"note","text":"Morning 1226 day. No verified water or cow xyz yet, so no leg named. Holding at the row with the group in sight."}],"say":"Billy, Zack, all: no verified leg yet, I hav
+- 14:41 act: {"actions":[],"say":"Adam, I hear you. No leg named yet. Hold in sight. If you stand alone within reach and name yourself, I will think of the melon."}
