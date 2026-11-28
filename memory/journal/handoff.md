@@ -1,9 +1,7 @@
-# Handoff, dawn 1242
+# Handoff, day 1244
 
-At x-974, y77, z-3036, alone, on open grass, not enclosed. Health 6.3 (steady, not regenerating while hunger 17 is low). Hunger 17, no food. Inventory: rose_bush, wooden_sword.
+At x-974, y77, z-3036, alone, open grass, not enclosed, no blocks to build with. Health 6.3 (steady, not regenerating while hunger 17 is low). No food. Inventory: rose_bush, wooden_sword.
 
-Jason and Zack are not in sight. Last said to them: walk to me in reach, I will not move until they are here.
+Jason, Zack and Clark are at or near the bed row, out of sight. Last said: I am holding still and will not walk alone; please come to me in reach.
 
-Found so far: no water yet. Cows and sheep seen near x-1040, z-3060 and x-1049, z-3086 (west, past a drop).
-
-Next: hold still until Jason and Zack are in reach. Do not walk alone. Once all are together, name a leg with real coordinates, tell the group first, and eat at hunger 10 or lower (no food now).
+Next: keep holding still. When Jason or Zack is in sight and in reach, walk only with them, name a leg with real coordinates, and tell the group first. Eat at hunger 10 or lower (no food now).

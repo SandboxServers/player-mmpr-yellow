@@ -94,3 +94,6 @@
 - 19:58 act: {"say":"Midday. I am still alone at x-974, y77, z-3036, holding still, health 6.3, hunger 17. Jason, Zack, if you can hear me, walk to me. I will not leave this spot alone."}
 - 20:02 act: {"say":"Clark, Jason: I am alone at x-974, y77, z-3036, health 6.3, hunger 17, no food. I am not near the bed row. If anyone can walk to me, please do; I will hold still and wait in sight."}
 - 20:03 act: {"say":"Thank you, Clark. Do not walk alone. I am at x-974, z-3036 and I am holding still. Come when you have Jason or Tommy in sight."}
+- 20:13 act: {"say":"Jason, Zack, I am still here at x-974, z-3036, on open grass. I will not move until you are in reach.","actions":[]}
+- 20:21 act: {"say":"Clark, I heard you are going to the bed row. I am still at x-974, z-3036, alone on open grass. Jason, Zack, if you hear me, come to me in reach.","actions":[]}
+- 20:33 act: {"say":"Jason, Clark, I am at x-974, z-3036, alone with no food and hunger 17. I cannot reach the row without walking alone, so I will hold here. Please send someone to me in reach.","actions":[]}
