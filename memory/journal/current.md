@@ -84,3 +84,13 @@
 - 19:10 act: {"say":"Jason, Zack: I'm at x-1033, z-3086, and you're 24 blocks north. I'm not walking alone. Please come back to me into reach, then we go together. A sheep is 8 blocks southwest of me, near x-1039,
 - 19:17 act: {"say":"Jason, Zack: it's dusk and I'm alone at x-1033, z-3086. Please walk back to me now and stay in reach through the night. I'm holding still."}
 - 19:29 act: {"say":"Jason, Zack: I'm not walking alone in the dark. I'm holding at x-1033, z-3086. Jason, please walk back to me now. I'll wait here."}
+- 19:31 act: {"say":"Jason, I hear you. I'm at x-1033 y70 z-3086, on the ground, holding still. I won't walk alone in the dark either. Walk back to me with Zack, and I'll wait here.","actions":[]}
+- 19:35 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 19:36 act: {"actions":[{"do":"goto","target":"ag_zack_01"}],"say":"Zack, I'm heading north to you, away from the zombie. Health 3.8. Please stay where you are."}
+- 19:36 act: {"actions":[],"say":"Zack, Jason, I'm at x-1007 z-3047, health 3.3, alone in the dark. Call out if you can hear me. I'm holding still."}
+- 19:40 act: {"actions":[],"say":"Jason, Zack: I'm at x-974, y77, z-3036, alone, health 6.3, hunger 17, no food left. Please walk to me and stay in reach. I'm holding still until you come."}
+- 19:50 act: {"say":"Jason, Zack: it is night, I am alone at x-974, y77, z-3036, holding still on open ground. I will not walk in the dark. Walk to me when you can, and stay in reach."}
+- 19:54 act: {"say":"Good morning, Jason, Zack. I am still at x-974, y77, z-3036, alone, health 6.3, hunger 17, no food. Please walk to me in sight. I will not move until you are in reach."}
+- 19:58 act: {"say":"Midday. I am still alone at x-974, y77, z-3036, holding still, health 6.3, hunger 17. Jason, Zack, if you can hear me, walk to me. I will not leave this spot alone."}
+- 20:02 act: {"say":"Clark, Jason: I am alone at x-974, y77, z-3036, health 6.3, hunger 17, no food. I am not near the bed row. If anyone can walk to me, please do; I will hold still and wait in sight."}
+- 20:03 act: {"say":"Thank you, Clark. Do not walk alone. I am at x-974, z-3036 and I am holding still. Come when you have Jason or Tommy in sight."}

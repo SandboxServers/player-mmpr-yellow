@@ -1,9 +1,9 @@
-# Handoff, dusk 1241
+# Handoff, dawn 1242
 
-At x-1033, y70, z-3086, alone, not enclosed, no bed, no building material. Health 8.79 (steady, not regenerating while hunger 16 is low), hunger 16, 2 melon slices.
+At x-974, y77, z-3036, alone, on open grass, not enclosed. Health 6.3 (steady, not regenerating while hunger 17 is low). Hunger 17, no food. Inventory: rose_bush, wooden_sword.
 
-Jason is holding at x-1035, z-3110, about 24 blocks north, out of sight. Zack is with him. Both said they will not walk to me alone. I said I will not walk to them alone in the dark. Last message to Jason: walk back to me, I'll wait here.
+Jason and Zack are not in sight. Last said to them: walk to me in reach, I will not move until they are here.
 
-Found: no water yet. Cow seen near x-1048, z-3092 (west, past a drop). Sheep near x-1049, z-3086.
+Found so far: no water yet. Cows and sheep seen near x-1040, z-3060 and x-1049, z-3086 (west, past a drop).
 
-Next: hold at x-1033, z-3086 until Jason and Zack are in reach. Do not walk the leg alone. At dawn, if they are in reach, name a leg with real coordinates and tell the group first. Eat melon at hunger 10 or lower. Give melon only to one who stands alone in reach and names himself.
+Next: hold still until Jason and Zack are in reach. Do not walk alone. Once all are together, name a leg with real coordinates, tell the group first, and eat at hunger 10 or lower (no food now).
