@@ -8,4 +8,5 @@
 - Sleep works only at night, in a bed or sealed shelter. Stand beside the bed, not on it.
 - Mulan is dead (sign at the row); her wall needs another helper.
 - Beds at the row are plentiful: many white beds along -944 to -958 at y 73. Troi took -944,73,-3048.
+- Hunger rises past 14 quickly for the group; several are at 19-20 by day 1235.
 - Unknown and still to learn: a water spot and a cow or sheep spot. Named only with real coordinates and company.
