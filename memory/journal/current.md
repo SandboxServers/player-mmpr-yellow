@@ -84,3 +84,5 @@
 - 13:27 act: {"actions":[{"do":"note","text":"Morning 1223: no real water or cow x,y,z known, so no daylight leg from me. Holding at the row in sight."}],"say":"Trini, morning 1223. No water or cow is known to me 
 - 13:45 act: {"actions":[],"say":"Billy, morning 1224. I still know no water or cow x,y,z, so I name no leg. I hold at the row in sight."}
 - 13:52 act: {"actions":[{"do":"note","text":"Morning 1224. Holding at -930,70,-3047 with Zeoblue and Jason in view. Health 18.6, hunger 15. No water or cow known, so no leg named."}],"say":"Trini here. Morning. I
+- 13:57 act: {"actions":[{"do":"note","text":"Midday 1224 at -930,70,-3047. Jason is in view 11 blocks off, with Zeoblue. Hunger 15, health 18.6. No water or cow known. Holding in sight."}],"say":"Jason, I can see
+- 13:57 act: {"actions":[],"say":"Jason, thank you. I hear you, and I am holding here in your sight. Kimberly is still unfound. I will walk nowhere without company."}
