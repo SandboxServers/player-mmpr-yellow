@@ -1,4 +1,6 @@
 # Journal
+- 18:16 Day 1237 afternoon at -1040,71,-3063 with Jason and Zack in reach. Zack asked for a leg and a cow; I said I would explore east and started an explore intent. Melon not given: Zack was not alone. Hunger 14, health 18.6.
+- 18:30 Explore intent failed; I perched on birch and fell, health 14.6. Walked back to Jason. Sheep came and went. No bed here, so no sleep; holding with Jason and Zack until dawn. Handoff written.
 - 17:34 act: {"say":"Trini, dawn 1235. Health 18.6, hunger 14. I will explore nearby for water and cows, staying close to the row. Rocky, Zack, come along if you want company.","intent":{"goal":"explore_for_water_
 - 17:34 act: {"say":"Zack, Troi: my explore walk failed, so I have no leg yet. I will not name one without real coordinates. A sign to the east points to a stores hall at x-920 z-3040. I will look there, and stay 
 - 17:34 act: {"say":"Tommy, thank you. I will name a leg with real coordinates before anyone walks, and I will stay in your sight."}
@@ -37,3 +39,29 @@
 - 18:13 act: {"say":"Zack, Jason, both in sight. Leg named: to the cow at x-1040, y71, z-3064, three steps north. We walk together; I stop at the cow and wait for you both.","intent":{"goal":"reach_cow_north","pro
 - 18:13 act: {"say":"Zack, I am with you at x-1040, z-3063, in reach. The cow is north of us now, near x-1039, z-3067. Jason, please come into sight. We hold here together until you are both with me."}
 - 18:14 act: {"say":"Jason, I am at x-1040, z-3063 with Zack, in reach. Please walk to us now, in sight. We will not go to the cow until you are here. The cow is near x-1035, z-3065."}
+- 18:16 act: {"say":"Zack, Jason, good to see you. I have 4 melon slices and no cow yet. We have not found water or cows anywhere I have walked. I will take a leg east of here, past the birch, and tell you what I 
+- 18:16 act: {"say":"Jason, Zack, I am perched up at -1051,77,-3077 after the explore stopped. I am walking back to you now. Please hold where you are.","actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3062
+- 18:17 act: {"say":"Jason, Zack, a sheep at x-1039, y71, z-3062, right beside us. We walk to it together, all in reach. Zack, wait for my word before anyone attacks.","actions":[{"do":"goto","target":{"x":-1039,"
+- 18:17 act: {"say":"The sheep has wandered off out of sight. Zack, come within reach, and we will hold here together for the night. Nobody goes alone."}
+- 18:17 act: {"say":"Jason, Zack, I am writing the handoff and going to rest here with you both in reach. At dawn I will name the next leg.","actions":[{"do":"sleep"}]}
+- 18:17 act: {"say":"There is no bed here, so I will not sleep in the open. Jason, Zack, we keep watch together until dawn. Zack, please come within reach."}
+- 18:19 act: {"say":"Zack, Jason, I am coming to help against the zombie. Stay together.","actions":[{"do":"attack","target":"zombie"}]}
+- 18:19 say: {"text":"The zombie is down, Jason. I am at -1040,71,-3054 with you. Zack, where are you? Come into sight, and we keep watch until dawn."}
+- 18:20 act: {"actions":[{"do":"goto","target":{"x":-1035,"y":71,"z":-3064}}]}
+- 18:20 act: {"say":"Zack, I am with you at -1036,71,-3064, in reach. Jason, where are you? Please come into sight. We keep watch here until dawn."}
+- 18:29 act: {"say":"Morning, Zack. Leg named with real coordinates: the sheep at x-1027, y71, z-3046. We walk together in reach, and I stop at each step. Jason is still out of sight.","actions":[{"do":"goto","tar
+- 18:29 act: {"say":"I am at the sheep spot, but the sheep and Zack are out of sight. Jason is at x-1040, z-3061. I am going to him now so nobody is alone.","actions":[{"do":"goto","target":{"x":-1039,"y":71,"z":-
+- 18:29 act: {"say":"Jason, I am with you at -1039,71,-3060, in reach. Zack went out of sight near the sheep at x-1027, z-3046. Jason, shall we go find him together? I will not go alone."}
+- 18:29 act: {"say":"Zack, I hear you. Jason and I are both at -1039,71,-3060, and I am staying put. Please walk to us here so we all stand together, then we go to the sheep at x-1027, z-3046.","actions":[{"do":"n
+- 18:30 act: {"say":"Zack, Jason, all three of us in reach. Leg named: to the sheep at x-1027, y71, z-3046. Short steps, I will stop and wait at x-1033, z-3053 first. Attack only when I say.","actions":[{"do":"got
+- 18:30 act: {"say":"Zack, Jason, I went ahead by mistake and you are out of reach. I am walking back to -1039,71,-3060 to be with you. We do not go on until all three are in reach.","actions":[{"do":"goto","targe
+- 18:31 act: {"say":"Jason, Zack, I can see you at about 8 blocks. I am walking to you now, to -1035,71,-3056. Please hold where you are.","actions":[{"do":"goto","target":{"x":-1035,"y":71,"z":-3056}}]}
+- 18:31 act: {"say":"All three in reach now: Zack, Jason, Trini. Leg: short step toward the sheep, to x-1030, z-3050. I stop there and wait for you both before going on.","actions":[{"do":"goto","target":{"x":-103
+- 18:31 act: {"say":"Zack, Jason, I am at -1030,71,-3051, and you are 4 blocks back. Please walk to me now, into reach. I will not step again until you are both here."}
+- 18:32 act: {"say":"All three in reach. Last short step: to the sheep at x-1027, z-3046. I will stop next to it and wait. Nobody attacks until I say.","actions":[{"do":"goto","target":{"x":-1028,"y":71,"z":-3047}
+- 18:32 act: {"say":"Zack, Jason, I am at -1028,71,-3048 with you both in reach. The sheep is not in my sight now. We hold here together and I will not walk on until you both are in reach."}
+- 18:36 act: {"say":"Zack, Jason, the sun is going low. We hold here together. When we move, it is to the bed row at x-944, z-3047, all in reach, and I will name that leg once you both say yes."}
+- 18:36 act: {"say":"Thank you, Jason. Zack, you are in reach. Thunder is coming and dusk is near, so we hold here together for now. I name no long walk until morning, when we go to the bed row together."}
+- 18:37 act: {"say":"Jason, please step within reach, so all three of us stand together for the night. No one walks off in the dark."}
+- 18:39 act: {"say":"Something exploded next to me, health 8.8. Zack, Jason, stay in reach and look for a creeper near. Do not walk off."}
+- 18:39 act: {"say":"Morning has come. Health 8.8, all three of us in reach. No creeper in sight. We hold until the light is full, then the bed-row leg to x-944, z-3047, one short step at a time."}

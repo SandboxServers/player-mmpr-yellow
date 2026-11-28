@@ -1,7 +1,7 @@
-# Handoff, dusk 1236
+# Handoff, dusk 1237
 
-At the stores hall, -919,71,-3041, with Zeogreen, Picard, Lewis, Worf, Zeoblue, Troi in reach; Data, Zeoyellow, Riker, MacDonald, LaForge close. Health 18.6 steady, hunger 14, holding 4 melon slices. Not enclosed.
+At -1039,71,-3062 with Jason in reach and Zack 3 blocks off, both holding with me. Health 14.6 (fell from a perch, lost 4), hunger 14, holding 4 melon slices. Not enclosed.
 
-Searched: north-west leg to x-940 z-3080 (bed row, birch, dark oak; no water, no cows). South leg to x-919 z-3010 was blocked; I was briefly alone and went back. Still no water, cows or sheep. Kimberly unfound. Enderman reported near the bed row.
+Found: a sheep came near here and wandered off. No water yet. Cow was seen near x-1040 z-3064.
 
-Next: sleep in the group's sight tonight. At dawn, name a leg with real coordinates, wait until company actually walks beside me, then go. Eat melon at hunger 10 or lower. Give melon only to one who stands alone within reach and names himself. Tell the group first when water or cows are found.
+Next: sleep in company tonight. At dawn, name a leg with real coordinates, wait until Jason and Zack are in reach, then go. Eat melon at hunger 10 or lower. Give melon only to one who stands alone within reach and names himself. Tell the group first when water or cows are found.
