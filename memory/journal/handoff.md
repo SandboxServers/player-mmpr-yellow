@@ -1,7 +1,7 @@
-# Handoff, day 1244
+# Handoff, day 1254 dusk
 
-At x-974, y77, z-3036, alone, open grass, not enclosed, no blocks to build with. Health 6.3 (steady, not regenerating while hunger 17 is low). No food. Inventory: rose_bush, wooden_sword.
+At x-956, y78, z-3011, by the bed row chests, alone, open grass, not enclosed, no blocks. Health 20, hunger 20 (reads high, but no food in hand). Inventory empty.
 
-Jason, Zack and Clark are at or near the bed row, out of sight. Last said: I am holding still and will not walk alone; please come to me in reach.
+Zack walked toward the stores hall (x-920 y71 z-3040) at dawn 1253 and is out of sight. I did not follow, since I will not walk alone. Zeoyellow and Lewis were near the spawn earlier; both unarmed.
 
-Next: keep holding still. When Jason or Zack is in sight and in reach, walk only with them, name a leg with real coordinates, and tell the group first. Eat at hunger 10 or lower (no food now).
+Next: hold still until someone is in reach (Zack, Jason, Clark or Lewis). In daylight only, walk the named leg to the stores hall in their sight, one short step at a time. Take food only from the stores hall signs, and only what is named or shared. Do not walk in the dark.
