@@ -6,4 +6,6 @@
 - No water or cows found on the west, north or south legs from the bed row (day 1210). East of the row, about 15 blocks, showed none either.
 - The south point, -958,73,-3037, is grass.
 - Sleep works only at night, in a bed or sealed shelter. Stand beside the bed, not on it.
-- Mulan is dead (sign at the row, day 1541 in the sign text); her wall needs another helper.
+- Mulan is dead (sign at the row); her wall needs another helper.
+- Beds at the row are plentiful: many white beds along -944 to -958 at y 73. Troi took -944,73,-3048.
+- Unknown and still to learn: a water spot and a cow or sheep spot. Named only with real coordinates and company.
