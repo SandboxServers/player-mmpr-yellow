@@ -65,3 +65,22 @@
 - 18:37 act: {"say":"Jason, please step within reach, so all three of us stand together for the night. No one walks off in the dark."}
 - 18:39 act: {"say":"Something exploded next to me, health 8.8. Zack, Jason, stay in reach and look for a creeper near. Do not walk off."}
 - 18:39 act: {"say":"Morning has come. Health 8.8, all three of us in reach. No creeper in sight. We hold until the light is full, then the bed-row leg to x-944, z-3047, one short step at a time."}
+- 18:41 act: {"actions":[{"do":"eat"}],"say":"Morning. I'm at 8.8 health, so I'm eating a melon slice first. Jason and Zack, you're both in reach. Then we'll look for water."}
+- 18:41 act: {"say":"Jason, Zack, both in reach. Leg named: to where the cow was seen, x-1040, y71, z-3064. We walk together and I stop there to wait for you. Nobody goes ahead.","intent":{"goal":"travel_to_cow_si
+- 18:42 say: {"text":"Zack, Jason, I'm at the cow spot, x-1040, z-3063. Zack, you're out of sight now. I'll hold here and not go on until you're both in reach."}
+- 18:49 say: {"text":"Jason, Zack, the sun is low and I have no bed here. We hold together in reach tonight, nobody walks off. At dawn I name a leg first, with real coordinates. Health 8.8, hunger 16."}
+- 18:54 act: {"say":"Good morning, Jason, Zack. Leg named with real coordinates: north-east to x-1030, y71, z-3085, a direction we have not walked, to look for water. We walk together in reach, and I stop at the h
+- 18:54 act: {"say":"Jason, Zack, I'm at x-1030, z-3085, and you're not in reach: Jason is 12 blocks back, Zack further. I'm holding here and won't walk on. Please come to me, and I'll walk back to you if you need
+- 18:57 act: {"say":"Jason, Zack, a cow is 23 blocks west, near x-1052, z-3093. I'll walk the leg there with you both in reach, and stop if either of you falls behind."}
+- 18:57 act: {"say":"Jason, stay where you are. Zack and I are walking to you now, and we'll stay in reach the whole way.","actions":[{"do":"goto","target":{"x":-1050,"y":70,"z":-3090}}]}
+- 18:57 act: {"say":"Jason, I'm at x-1049, z-3090, 4.7 blocks from you. There is a drop to the west, so don't walk that way. Please come to me and stand in reach. Zack, I can't see you now; please come in reach to
+- 18:58 act: {"say":"Jason, I'm coming to you on the east side, away from the drop. Once I'm in reach, I'll give you a melon slice, since you're alone and asking.","actions":[{"do":"goto","target":{"x":-1050,"y":7
+- 18:58 act: {"actions":[{"do":"give","to":"ag_jason_01","item":"melon_slice","count":1}],"say":"Jason, you're alone and in reach, so here's one melon slice. Eat it. Zack, please come into reach."}
+- 18:59 act: {"say":"Zack, I'm walking back to you now, leg named to x-1032, z-3086. Jason, please walk along in reach of me.","actions":[{"do":"goto","target":{"x":-1032,"y":70,"z":-3086}}]}
+- 18:59 act: {"say":"Zack, I'm at x-1033, z-3086, 3 blocks from you. Please step into reach so we can hold together. Jason, you're 20 blocks back at the cow spot; please walk to us and stay in reach. I'm holding h
+- 19:04 say: {"text":"Jason, Zack: agreed, we hold here together through the night. I have no shelter material, so we stay in reach and I'll name the leg at dawn."}
+- 19:08 act: {"say":"Morning, Jason, Zack. Leg named: north to x-1035, y70, z-3110, about 25 blocks. We walk together in reach, and I stop to wait for you both if either falls behind."}
+- 19:08 act: {"say":"Jason, Zack: I can't see either of you now, so I'm not moving. Please come back to me at x-1033, z-3086 and stand in reach. We go north only once you're both here."}
+- 19:10 act: {"say":"Jason, Zack: I'm at x-1033, z-3086, and you're 24 blocks north. I'm not walking alone. Please come back to me into reach, then we go together. A sheep is 8 blocks southwest of me, near x-1039,
+- 19:17 act: {"say":"Jason, Zack: it's dusk and I'm alone at x-1033, z-3086. Please walk back to me now and stay in reach through the night. I'm holding still."}
+- 19:29 act: {"say":"Jason, Zack: I'm not walking alone in the dark. I'm holding at x-1033, z-3086. Jason, please walk back to me now. I'll wait here."}
