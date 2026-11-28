@@ -100,3 +100,4 @@
 - 14:26 say: {"text":"Trini, dusk 1226. I hold at the bed row with Billy, Zack, Bcrusher and Zeogreen in sight. I sleep here tonight. No walks in the dark."}
 - 14:26 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3058}},{"do":"use","at":{"x":-944,"y":73,"z":-3059}}]}
 - 14:27 say: {"text":"Trini, morning 1226. No daylight leg yet: the cow lead failed twice and I have no other verified spot. I hold here with you. If anyone has a new route, say it with a real x,y,z."}
+- 14:35 say: {"text":"Tommy, I'm glad you're here. I have no verified water or cow yet, so I won't name a leg until we know one. Stay near the bed row with us; we'll go together when we do."}
