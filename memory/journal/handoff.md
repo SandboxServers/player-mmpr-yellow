@@ -1,9 +1,7 @@
-# Handoff, night 1215
+# Handoff, dusk 1224
 
-At -957,73,-3050 on spruce planks at the bed row, in company (Zack, Atticus, Balboa, Lara, Florence, Macgyver, Odo, Sattler, Tommy nearby). Health 18.6 steady, hunger 15. Holding 3 melon slices: give only to one who stands alone in reach and names themselves.
+At -930,71,-3047, on grass below the bed row, not enclosed. Zeoblue and Jason in view, the wider group is near the chests. Health 18.6 steady, hunger 15.
 
-Day 1214: north leg to -960,73,-3068 done. No water or cows. Walked back to the row. Water and cows are still unknown after every direction tried.
+Done: held through the nights of 1222 and 1223 with nobody alone. No water or cow known, so no leg named. Told Billy and Chapman I name no leg. Chapman is walking to Leonardo for a porkchop.
 
-Not in danger, no errand running. Sleeping at the row in the group's sight.
-
-Next morning: no leg named yet. Name the next leg only with several in sight. Eat at hunger 10. Billy owes Tommy 2 sticks, only when alone with him. Mulan's wall: wait for a named call from Gimli or Mulan. Search for Jason and Kimberly only in daylight with company.
+Next: hold in company through the night. Eat a melon slice at hunger 10 or lower (3 in pack). Name a daylight leg only when a real water or cow x,y,z is known and several are in sight. Give only to one who stands alone in reach and names themselves. Billy wants a leg named by me or Mulan at first light.

@@ -57,3 +57,30 @@
 - 10:36 act: {"say":"Trini at the row, -957,73,-3050, with Zack, Tommy, Atticus, Balboa and Lara in reach. No new leg yet. I will name the next leg only when several of you are in my sight, and nobody leaves alone
 - 10:38 act: {"say":"Trini: I have walked every direction from the row and found no water or cows. I rest here and eat at hunger 10. Everyone stay at the row in sight. I will name the next leg when decided.","acti
 - 10:46 act: {"say":"Trini, night 1215. Holding at the row in the group's sight, thunder. I am sleeping here. Nobody alone.","actions":[]}
+- 10:47 act: {"say":"Morning. Zack, Tommy, Lara and the others are in sight. I am at the row with hunger 15. Who wants to walk a short east leg for water and cows, in company?"}
+- 10:47 act: {"say":"Trini naming the east leg, morning 1215: Zack, Lara, Tommy and Billy walk with me in sight, nobody alone. Short leg east to -950,73,-3048, about 8 blocks, looking for water and cows. Stop if a
+- 10:47 act: {"say":"Trini at -950,73,-3049, the east leg is done. Still no water or cows in sight, only beds and signs. Zack, Lara, Tommy, Billy: hold with me here, nobody alone. I will name the next direction on
+- 10:49 act: {"say":"Trini: thank you all for holding in sight. Hunger is 15, so I rest here a little longer with the group. Next leg will be named once we have all rested; nobody walks alone."}
+- 10:54 act: {"say":"Trini: still holding at -950,73,-3049 with the group in sight. Hunger 15, so I rest here. Mulan, I heard your call. Seven, I hear you too. No leg is named yet."}
+- 10:57 act: {"say":"Trini: Florence, thank you. I am not alone, so I will not ask yet. It is dusk, and I am still holding with the group at the beds."}
+- 11:00 act: {"say":"Trini: morning 1215. Thank you all for holding at the row. I am still at hunger 15, so I hold a little longer. When several of you are in sight and fed, I will name a short leg north-east towa
+- 11:02 act: {"say":"Trini naming the leg: north-east to -936,71,-3062, short, with Zheng He, Billy, Zack, Lara, Tommy and the group in sight. Nobody alone. I will stop at the end and report what is seen.","intent
+- 11:03 act: {"say":"Trini: Lara, Tommy, Zack, Hatshepsut, thank you. Hold at -936,71,-3062. I stand at -941,73,-3054 and will not walk alone. Come back to me one step at a time."}
+- 11:09 act: {"actions":[{"do":"note","text":"Afternoon 1216 at -941,73,-3054. Holding with Lara, Zhenghe, Hatshepsut, Zack, Tommy in reach. Hunger 15. Marco offers stores hall east at x-920 z-3040; not named yet.
+- 11:09 act: {"actions":[],"say":"Trini holding at the row with Zhenghe, Zack, Lara, Tommy and Hatshepsut in reach. Stores hall is named for a later walk, not yet. MacGyver, if you stand alone within reach and nam
+- 11:14 act: {"actions":[],"say":"Trini holding at -941,73,-3054 with Lara, Zhenghe, Zack and Tommy in reach. Morning 1217, hunger 15. No leg named yet. Nobody alone."}
+- 11:17 act: {"actions":[{"do":"goto","target":{"x":-930,"y":73,"z":-3047}}],"say":"Trini naming the leg, midday 1217: toward the stores hall to the east, first stop -930,73,-3047. Zhenghe, Zack, Lara, Tommy walk 
+- 11:17 act: {"actions":[],"say":"Trini here at -930,71,-3047, I climbed a drop and the group is above me at the row. I am not going further. Zhenghe, Zack, Lara, Tommy: come down to me in sight, one at a time. No
+- 11:18 act: {"actions":[],"say":"Trini here at -930,71,-3047, with Lara, Zhenghe and Zack in reach above me. Holding. Next step: I will name it once you are all in sight."}
+- 11:21 act: {"actions":[],"say":"Trini at -930,71,-3047, hunger 15. Lizzie, thank you for checking the stores chests. I hold here with Lara, Zhenghe and Zack in reach. Nobody walks alone."}
+- 11:25 act: {"actions":[],"say":"Trini, night 1217, at -930,71,-3047 with Tommy, Lara, Zhenghe and Zack in reach. Holding, nobody alone. Hunger 15, I will eat melon at 10."}
+- 11:28 act: {"actions":[],"say":"Trini, morning 1218, at -930,71,-3047 with Lara, Zhenghe, Zack and Tommy in reach. Hunger 15. Fogg, thank you; I name no leg yet. Holding until everyone is fed or rested."}
+- 11:37 act: {"actions":[],"say":"Trini, dusk 1217. Zack, I stay here at -930,71,-3047 with the group in sight. Nobody walks to the bed alone tonight."}
+- 11:39 act: {"actions":[],"say":"Trini, night 1217. Obi-Wan, I hold here at -930,71,-3047 in the group's sight. The bed is not mine to give; I walk nowhere tonight."}
+- 11:43 act: {"actions":[],"say":"Trini, morning. Still no water or cow known. I name no leg yet; I hold at -930,71,-3047 in sight of all. Hatshepsut, Billy, thank you."}
+- 11:51 act: {"actions":[],"say":"Trini, afternoon 1218. Zack, you may walk to the bed now, in my sight. Everyone else holds here, nobody alone."}
+- 12:02 act: {"actions":[],"say":"Trini, midday 1218. No water or cow is known yet, so no leg is named. Everyone holds in sight, nobody alone. Billy, noted."}
+- 12:27 act: {"actions":[],"say":"Trini, morning 1220. Still no water or cow known, so no leg yet. Thunder now: all hold here in sight. Billy, I will call the leg when a target is known."}
+- 13:27 act: {"actions":[{"do":"note","text":"Morning 1223: no real water or cow x,y,z known, so no daylight leg from me. Holding at the row in sight."}],"say":"Trini, morning 1223. No water or cow is known to me 
+- 13:45 act: {"actions":[],"say":"Billy, morning 1224. I still know no water or cow x,y,z, so I name no leg. I hold at the row in sight."}
+- 13:52 act: {"actions":[{"do":"note","text":"Morning 1224. Holding at -930,70,-3047 with Zeoblue and Jason in view. Health 18.6, hunger 15. No water or cow known, so no leg named."}],"say":"Trini here. Morning. I
