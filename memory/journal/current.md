@@ -102,3 +102,4 @@
 - 21:10 act: {"say":"Still alone at x-974, z-3036, holding still. No food, hunger 17. Jason, Zack, Clark: come to me in reach and I will walk with you.","intent":{"goal":"hold_and_wait_for_company","program":"rest
 - 21:57 act: {"say":"Jason, Zack, Clark, I am alone at the grass edge, holding still. I have no food. If you are near, please come into view."}
 - 22:09 say: {"text":"Clark, I heard you at the row. I am alone at x-974, z-3036, no food. Please bring someone in sight, and I will walk to you with them."}
+- 22:43 act: {"say":"I am alone at x-974, z-3036, holding still with no food. Jason, Zack or Clark, if you are near, please come to me.","actions":[]}
