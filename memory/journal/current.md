@@ -1,2 +1,1 @@
 # Journal
-- Morning 1232 (day 0 this life). At bed row -945,73,-3060 with Billy, Zeoblue, Jason; Troi nearby. Health 18.6 steady, hunger 14, holding 3 melon slices. Greeted the group and asked after Kimberly, water and cows. No one has seen Kimberly or found water or cows. No leg named (no real coordinates). Troi asked Billy for planks for a shelter; Billy said no, promised to Ripley. Holding in company. Eat only at hunger 10 or lower.
