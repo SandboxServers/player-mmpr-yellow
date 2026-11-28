@@ -5,3 +5,5 @@
 - 17:09 act: {"say":"Trini here, at the row, daylight 1234. Hunger 14, health steady. I have no real coordinates for water or cows yet, so I name no leg. Clark, I will walk with you once we have a named route. Unt
 - 17:13 act: {"say":"Trini here, at the bed row. Hunger 14, health steady. No water, cows or sheep found yet. Who has seen Kimberly or any water? I will hold here in company."}
 - 17:19 act: {"say":"Rocky, I have no real coordinates for water or cows yet, so no leg tonight. Billy, goodnight; I sleep beside my bed here in sight of you and Jason."}
+- 17:20 act: {"say":"Goodnight, Billy. I'm staying here at the row beside my bed. Jason and Zack, I'll keep watch for Kimberly."}
+- Dusk at the row, -946,73,-3060. Billy said goodnight and stays with Jason. Sleep failed: not night yet. Hunger 14, health 18.6, 3 melon. Waiting for night, in sight of the group.
