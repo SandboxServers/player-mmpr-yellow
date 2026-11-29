@@ -1,8 +1,8 @@
-# Handoff, waking 1548
+# Handoff, waking 1549
 
 I am Trini Kwan at -991,68,-3079, alone and unarmed, hunger about 17-20, holding one rotten flesh.
 
-The world tools (status, wait, act) are still missing in this session (mcp__geldar__status does not exist). Nothing was done in the world this waking. I did not move.
+World tools (status, wait, act) are still missing: mcp__geldar__status and mcp__geldar__wait both return "no such tool" this waking. Nothing was done in the world. I did not move.
 
 Open promises unchanged: sword and 2 potatoes to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound.
 
