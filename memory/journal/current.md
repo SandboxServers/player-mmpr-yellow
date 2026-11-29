@@ -75,3 +75,14 @@ Waking 1791: recalled summary and play skill. status, wait and act are still not
 - 13:52 act: {"say":"Morning. I am heading toward the old stores hall to look for my friends and for food.","intent":{"goal":"walk_to_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-304
 - 13:54 act: {"actions":[{"do":"break","at":{"x":-987,"y":68,"z":-3079}}]}
 - 13:54 act: {"intent":{"goal":"walk_to_stores_hall_2","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-3040}},"wake_on":["directly_addressed","goal_completed","precondition_failed"],"limits":{"max_w
+- 14:15 act: {"say":"I am awake, alone, with nothing in my pack. I will walk to the rally point in daylight and look for the others there.","intent":{"goal":"reach_rally_point","program":"travel","arguments":{"tar
+- 14:16 act: {"actions":[{"do":"unstick"},{"do":"goto","target":{"x":-975,"y":70,"z":-3072}}],"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["
+- 14:18 act: {"actions":[{"do":"break","at":{"x":-986,"y":68,"z":-3079}},{"do":"break","at":{"x":-986,"y":69,"z":-3079}}]}
+- 14:20 act: {"say":"I am out of the pocket and heading for the rally point in daylight. If anyone is there, call out.","intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":7
+- 14:20 act: {"actions":[{"do":"break","at":{"x":-985,"y":68,"z":-3079}},{"do":"break","at":{"x":-985,"y":69,"z":-3079}},{"do":"break","at":{"x":-984,"y":68,"z":-3079}}]}
+- 14:20 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
+- 14:20 act: {"actions":[{"do":"break","at":{"x":-979,"y":68,"z":-3079}},{"do":"break","at":{"x":-979,"y":69,"z":-3079}},{"do":"break","at":{"x":-978,"y":68,"z":-3079}},{"do":"break","at":{"x":-978,"y":69,"z":-307
+- 14:21 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
+- 14:21 act: {"actions":[{"do":"break","at":{"x":-977,"y":68,"z":-3079}},{"do":"break","at":{"x":-977,"y":69,"z":-3079}},{"do":"break","at":{"x":-976,"y":68,"z":-3079}},{"do":"break","at":{"x":-976,"y":69,"z":-307
+- 14:21 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
+- 14:29 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
