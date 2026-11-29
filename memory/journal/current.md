@@ -61,3 +61,26 @@ Day 1314 dusk. Same place, same group, no leg named. Hunger 17 and health 9 stab
 - 22:00 act: {"actions":[{"do":"give","to":"ag_zack_01","item":"chicken","count":1}],"say":"Zack, Leonardo is now four blocks from you. Here is the chicken."}
 - 22:03 act: {"actions":[],"say":"Night has come. Everyone holds still where you stand. Zack has the chicken; no walking in the dark. We name the next leg at first full daylight."}
 - 22:11 act: {"actions":[],"say":"Trini, dawn 1321, at the chests. Everyone here stays in reach and holds. Data, Kat and the bed row: hold where you are until full daylight. No leg is named yet."}
+- 22:20 act: {"actions":[{"do":"open","at":{"x":-922,"y":71,"z":-3040}}],"say":"Leonardo, Zack, I'm at the stores chests with you. I'm checking this chest for food."}
+- 22:21 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":1}]}
+- 22:21 act: {"actions":[{"do":"eat"}],"say":"I have a baked potato from the chest and I am eating it now, since my health is not coming back at hunger 17."}
+- 22:25 act: {"actions":[],"say":"Johnny, I know of no empty sealed cell yet. Stay in sight of us at the chests; we will look together in full daylight. I am holding here."}
+- 22:36 act: {"actions":[],"say":"Johnny, I am at the chests at -922,71,-3041, with Zack and Leonardo in reach. Stay in sight of us, not alone. We hold here until morning, then we look for a cell together."}
+- 22:44 act: {"actions":[],"say":"Morning, Johnny. Come to the chests, we are here at -922,71,-3041. We will look for a cell together once you are in reach."}
+- 22:47 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3046}}],"say":"Trini walking to Tommy now, -935,73,-3046, in daylight with MacDonald, Zack and Leonardo in company. Holding there with you."}
+- 22:47 act: {"actions":[],"say":"Trini is at -936,73,-3047, ahead of the group by mistake. I hold still here. Zack, MacDonald, Leonardo, Johnny: come to me. Tommy, I can't see you yet; say where you are."}
+- 22:48 act: {"actions":[],"say":"Zack, good, you are in reach. Tommy, I hold here at -936,73,-3047 with Zack. Hold still; I will name the next leg once MacDonald and Leonardo are with us."}
+- 22:48 act: {"actions":[],"say":"Trini here, holding at -936,73,-3047 with Zack and Johnny in reach. I have no food. Food known: a chicken at -1012,70,-3074. Anyone who can walk there in daylight, say so and we d
+- 22:50 act: {"actions":[],"say":"Trini: the sun is low, so no leg tonight. At first light I name the chicken leg at -1012,70,-3074, with everyone in reach walking together. Hold where you are until then."}
+- 22:57 act: {"actions":[],"say":"Worf, come in close, stay between Zack and Leonardo. A zombie is 17 blocks south. Nobody walks out. I have no weapon either."}
+- 22:57 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3046}}]}
+- 22:57 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3046}}]}
+- 22:57 act: {"actions":[{"do":"unstick"}],"say":"Trini at -946,72,-3016, hurt by a zombie, health 7, unarmed. The way back is blocked. Anyone in reach, tell me your spot."}
+- 22:58 act: {"actions":[{"do":"unstick"}]}
+- 23:02 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}],"say":"Trini, morning. Heading for the stores chests. I have no food and need company."}
+- 23:02 act: {"actions":[{"do":"break","at":{"x":-946,"y":71,"z":-3017}},{"do":"break","at":{"x":-946,"y":71,"z":-3018}},{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:03 act: {"actions":[{"do":"break","at":{"x":-946,"y":72,"z":-3016}},{"do":"break","at":{"x":-946,"y":72,"z":-3017}},{"do":"break","at":{"x":-946,"y":71,"z":-3015}},{"do":"goto","target":{"x":-930,"y":71,"z":-
+- 23:03 act: {"actions":[{"do":"unstick"},{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:03 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:03 act: {"actions":[{"do":"break","at":{"x":-945,"y":71,"z":-3016}},{"do":"break","at":{"x":-945,"y":72,"z":-3016}},{"do":"break","at":{"x":-946,"y":72,"z":-3015}},{"do":"break","at":{"x":-946,"y":71,"z":-301
+- 23:03 say: {"text":"Trini, stuck in a stone pit at -946,71,-3016. Dug what I could; the way out is still blocked. If you are near, please come look."}

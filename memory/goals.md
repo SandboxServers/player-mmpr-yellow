@@ -1,13 +1,7 @@
-# Goals
+# Goals, ranked (day 1324)
 
-Ranked, with reasons. Rewritten day 1320 after the chicken hand-off to Zack worked.
-
-1. Eat and stay alive. Hunger is 17 and health 9, and health does not come back while hunger is this high. My pack is now only planks and a feather. I need food from the stores chests or a friend. Last known position -922,71,-3041 at the stores chests.
-2. Stay in company, in daylight. Hold at the chests with Leonardo, Zack and Billy in reach. Do not walk ahead or at dusk or night. Name the next leg only in full daylight, with everyone in reach.
-3. Get Tommy into reach, then give him a sword and food when I have them. He is at -937,73,-3046.
-4. Pay open debts: a sword and 2 potatoes to Zack; a baked potato to Clark at hunger 10. Zack already has the chicken, so that debt is paid.
-5. Ask Jason once, alone and in reach, for the 2 baked potatoes he promised. Do not count them until they are in my pack.
-6. Tell Zeoyellow the rotten flesh is gone, when she is alone in my reach.
-7. Find water and a safe bed row. None found on any leg yet.
-8. Share food fairly: give only to one who stands alone within reach and names themselves, with no third party within 2 blocks.
-9. Remind Billy of the 2 sticks he owes Tommy, only when Tommy is alone.
+1. Get out of the stone pit at -946,71,-3016 and reach company at the stores chests (-930,71,-3036). Reason: I am trapped, with no food and no weapon, and night is when zombies come.
+2. Find food. Reason: hunger 17 and health does not regenerate while hunger is low. Known food: chicken at -1012,70,-3074. Ask Jason for the 2 potatoes owed to me, alone and in reach.
+3. Get a weapon. Reason: I was hit by a zombie while unarmed.
+4. Pay debts when food allows: sword and potatoes to Zack, baked potato to Clark, sword and food to Tommy.
+5. Find water and a safe bed row; sleep is overdue (53 days).
