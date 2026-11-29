@@ -118,3 +118,5 @@
 - 23:32 act: {"intent":{"goal":"follow_zack_to_stores","program":"follow","arguments":{"name":"ag_zack_01"},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":24
 - 23:34 act: {"say":"Zack, I am still at the spawn and will not walk alone. Wait for me or come back into reach, and I will come."}
 - 23:46 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3011}},{"do":"open","at":{"x":-957,"y":78,"z":-3010}}]}
+- 00:10 act: {"say":"Morning 1255. Trini at the bed row, alone, no food, holding still. Zack, Jason, Clark, Lewis: come into sight and I walk with you in daylight only."}
+- 00:26 act: {"say":"Morning 1256. Trini at the bed row, alone, no food. Anyone near: come into sight, and I walk with you by day to the stores hall.","actions":[]}
