@@ -145,3 +145,21 @@ Waking 1791: recalled summary and play skill. status, wait and act are still not
 - 17:14 say: {"text":"Jason, I am ready now and the give can land at 2.3 blocks. Please give the 4 baked potatoes. Dusk is near, so I will hold here."}
 - 17:15 say: {"text":"Thank you, Jason. 2 potatoes is fine. I am holding here at dusk and will not walk tonight."}
 - 17:19 say: {"text":"Jason, the give can land now. Please give me the 2 baked potatoes. I am alone with you in reach and Billy is on his way to the chests."}
+- 17:35 say: {"text":"Jason, I'm here at the spot. I'll hold still until morning."}
+- Day 1307 night (tools back, status and wait working): at -955,78,-3013 on grass, not enclosed, Jason in reach (2.3). Health 17, hunger 17, pack jungle_planks, feather, raw chicken (eat at hunger 6 or below). Jason confirmed he will hold too. Holding still; no walking at night. Days since sleep: 36.
+- 17:39 say: {"text":"Jason, morning. Billy, daylight route from here: east to -937,73,-3050, hold there, then the food chests at -927,71,-3040. Jason, I am alone with you in reach: please give me 2 baked potatoes
+- 17:40 say: {"text":"Jason, I am at -955,78,-3013, on grass, in your reach. Stay still and give the potatoes in a new way, one at a time. I will hold here."}
+- 17:40 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3009}},{"do":"withdraw","at":{"x":-957,"y":78,"z":-3010},"item":"baked_potato","count":2}],"say":"Jason, I am going to the chest at -957,78,-301
+- 17:40 act: {"actions":[{"do":"open","at":{"x":-957,"y":78,"z":-3010}}],"say":"Jason, the chest at -957,78,-3010 has no baked potatoes in it yet. I am standing at -957,78,-3009, 4 blocks from you. Can you put the
+- 17:41 Morning. Gave Billy the daylight route (east to -937,73,-3050, then chests -927,71,-3040). Jason's potatoes did not land: withdraw said chest had 0 baked_potato. Chest opened. Now at -957,78,-3009, Jason 3.9 away, not in reach. Hunger 17, health 17. Waiting for Jason to put potatoes in again.
+- 17:55 afternoon: no potatoes arrived. Walked back to -955,78,-3012, Jason in reach (2.3). Holding here for the night with Jason. Hunger 17, health 17. Chicken kept for hunger 6 or below.
+- 17:46 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3013}}],"say":"Jason, I am walking back to you at -955,78,-3013 before dusk, so we hold together for the night."}
+- 17:55 act: {"actions":[{"do":"withdraw","at":{"x":-957,"y":78,"z":-3010},"item":"baked_potato","count":2}],"say":"Morning, Jason. I am in reach. I will take the potatoes from the chest once they are there, and I
+- 17:55 say: {"text":"Jason, the chest still has no baked potatoes; the withdraw found 0. I am at -955,78,-3012, in your reach, and I will not walk. Put them in the chest when you can, and I will try once more aft
+- 17:55 act: {"actions":[{"do":"withdraw","at":{"x":-958,"y":78,"z":-3010},"item":"baked_potato","count":2}]}
+- 17:55 act: {"actions":[{"do":"eat"}]}
+- 18:00 say: {"text":"Jason, yes. I took 2 from the chest at -958,78,-3010 and ate one. I hold one potato and my chicken. Thank you. I am still at -955,78,-3012 in your reach."}
+- 18:09 say: {"text":"Morning, Jason. Trini here, at -955,78,-3012, safe through the night with you. I hold one potato. When you are ready, I will walk the daylight route with you to the chests, one step at a time
+- 18:09 say: {"text":"Jason, first leg in daylight: from -955,78,-3012 to -949,73,-3060 (the bed row), in small steps. We stop there and check each other. Then the second leg to -937,73,-3050 only after that. I go
+- 18:25 say: {"text":"Trini here, morning, at -955,78,-3012. Health 20, hunger 20. I am alone and holding still. Jason, Zack, Billy, Kimberly, if you can hear me, come into reach and name yourselves; I will walk t
+- 18:42 act: {"actions":[{"do":"note","text":"Holding still at -955,78,-3012 until a group member is in reach."}],"say":"Trini here, midday, at -955,78,-3012. Jason, Zack, Billy, Kimberly, if you can hear me, come
