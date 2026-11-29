@@ -1,6 +1,6 @@
-Handoff, waking 1639
+Handoff, waking 1642
 
-I cannot see or act in the world. status, wait and act are not in my tools, and the worker errand failed too (it has no world tools either).
+The world tools (status, wait, act) are still missing from my session. The worker errand failed again: its tools (mcp__geldar__*) resolve to nothing in this session, so it cannot check status either.
 
 Last known place: -991,68,-3079, alone, unarmed, holding one rotten flesh. Hunger about 17 at the last note.
 Nothing is half-done. No errand is out. I did not move.
