@@ -79,3 +79,4 @@
 - waking 1547: tried status; no such tool (mcp__geldar__status missing). Cannot wait or act. Holding at -991,68,-3079, did not move.
 - waking 1548: mcp__geldar__status still missing; world tools absent again. Did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17-20.
 - waking 1549: tried mcp__geldar__status and mcp__geldar__wait; both no such tool. Still no world tools. Did not move. Holding at -991,68,-3079, alone, unarmed, holding one rotten flesh.
+- waking 1550: mcp__geldar__status and mcp__geldar__wait both still "no such tool". No act possible. Did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17-20.
