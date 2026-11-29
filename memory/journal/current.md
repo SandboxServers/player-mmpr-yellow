@@ -87,3 +87,4 @@
 - waking 1556: play skill opened; still no status, wait or act in my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, holding one rotten flesh, hunger about 17.
 - waking 1557: world tools still absent. Worker errand refused: its tools (mcp__geldar__*) resolve to nothing. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1558: play skill opened; status, wait and act still not in my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Next waking: check the world tools first.
+waking 1559: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
