@@ -1,9 +1,11 @@
-# Handoff, morning 1270
+# Handoff, night 1270
 
-At the bed row, -949,73,-3060, on spruce planks, not enclosed, in company with Riker, Billy, Jason, Clark, Zeoblue, Zeopink, Beverly, Kat. Health 12.7, hunger 17, one rotten flesh.
+At the bed row, -949,73,-3060, on spruce planks, not enclosed, in company with Riker, Billy, Jason, Clark (holding wooden_sword), Zeoblue, Zeopink, Beverly, Kat. Health 12.7, hunger 16, one rotten flesh.
 
-Wesley is at -953,73,-3047, about 14 blocks off, not yet named on a leg. Riker still holds 2 rotten flesh for Clark, to be given when Clark is alone and close.
+Wesley (wcrusher) is alone at -953,73,-3047, about 14 blocks off, no sword, hunger 17. He will not walk in the dark. Clark will hand him the wooden sword when he comes to the row. Name him on a leg at first light, with coordinates, only when he is in reach.
 
-No sheep seen since the spot -948,72,-3077. Food is the need.
+Riker still holds 2 rotten flesh for Clark, to be given when Clark is alone within 2 blocks and names himself.
 
-Next: sleep in a bed with the group. After waking, name legs with coordinates only when all are in reach. Look for the sheep in daylight, then water and the cow spot.
+No sheep seen since -948,72,-3077. Food is the need. A bow is drawn to the northeast now and then; nobody has been hit.
+
+Next: sleep in a bed with the group. At first light, collect everyone in reach, then one daylight leg to the sheep, all walking together.

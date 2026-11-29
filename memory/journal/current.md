@@ -198,3 +198,22 @@
 - 04:57 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3060}}]}
 - 04:57 say: {"text":"Trini: we are at the bed row -949,72,-3060, in company. Wesley, walk to us now as named, in company. Then we all sleep in the beds here. No one walks after that."}
 - 05:00 say: {"text":"Trini: I lie down in the bed here at -949,73,-3060 to sleep. Stay in reach, do not walk. Wesley, hold where you are until you are named."}
+- 05:01 act: {"say":"Trini: daylight leg to the sheep at -948,72,-3077. Everyone in reach, follow me one at a time. Jason and Billy first. Wesley, come to -949,72,-3065 and hold.","actions":[{"do":"goto","target":
+- 05:01 act: {"say":"Trini: I walked alone to -948,72,-3069 and the group stayed behind. I am going back to the bed row at -949,73,-3060. Hold there. No one come past it.","actions":[{"do":"goto","target":{"x":-94
+- 05:01 say: {"text":"Trini: back at the bed row. Sheep is at -948,72,-3077. I will not walk alone again. Jason, Billy and Clark: say if you will walk with me there."}
+- 05:02 say: {"text":"Trini: it is dim, so we hold at the bed row tonight. No walking. Sheep leg at dawn, in daylight, everyone together. Jason, come back to the row now."}
+- 05:09 say: {"text":"Trini: sheep leg now, daylight. Named: Jason, Billy, Clark, Kat, Beverly, Riker. Walk with me to -948,72,-3070 first. Wait for each of you to reach me before the next step."}
+- 05:09 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3070}}]}
+- 05:09 act: {"say":"Trini: I went ahead alone again. Going back to the row now. Nobody else moved, so the sheep leg waits until you walk with me.","actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}]}
+- 05:09 say: {"text":"Trini: I am at the bed row at -949,73,-3060 with the group. Hold here. I will not go on until everyone is in reach."}
+- 05:10 say: {"text":"Trini: Billy, Clark, stop where you are and hold. Come back to me at the row. Nobody goes ahead."}
+- 05:14 say: {"text":"Trini: Wesley, come to the row now, at -949,73,-3060, by daylight. Walk straight to us. We are all here."}
+- 05:16 say: {"text":"Trini: Wesley, it is dusk. Come to the row now, straight to -949,73,-3060. We spend the night here together."}
+- 05:18 say: {"text":"Trini: Night now. We stay at the row in company. Wesley, hold where you are until first light, then walk to us."}
+- 05:18 say: {"text":"Trini: Morning. Sheep leg, daylight, all in company: I walk first to -948,72,-3070. Follow one step at a time. Nobody goes ahead of me."}
+- 05:18 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3070}}]}
+- 05:18 act: {"actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}],"say":null}
+- 05:18 act: {"actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}]}
+- 05:18 say: {"text":"Trini: I am alone at -948,72,-3069 at night. Group, where are you? Answer me."}
+- 05:19 act: {"actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}]}
+- 05:19 say: {"text":"Trini: I am back at the row, with you all. No walking tonight. Sleeping here."}
