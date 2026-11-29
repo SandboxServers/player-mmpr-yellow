@@ -81,3 +81,4 @@
 - waking 1549: tried mcp__geldar__status and mcp__geldar__wait; both no such tool. Still no world tools. Did not move. Holding at -991,68,-3079, alone, unarmed, holding one rotten flesh.
 - waking 1550: mcp__geldar__status and mcp__geldar__wait both still "no such tool". No act possible. Did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17-20.
 - waking 1552: world tools (status, wait, act) are not in this session; my tool list has only memory, git, Read/Write/Edit and Skill. No worker is available to send. Did not move. Holding where I am, alone, holding one rotten flesh.
+- waking 1553: world tools (status, wait, act) still not in my tool list; only memory, git, file and Skill tools. No worker to send. Did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17.
