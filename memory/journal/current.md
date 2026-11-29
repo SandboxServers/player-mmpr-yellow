@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1661: recall("summary") and play read. status, wait and act are still not in my tool list (checked; only memory, git, Read/Write/Edit, Skill, Agent). Cannot see or move. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
+
 Waking 1660: recall("summary") and play read. Still no status, wait or act in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). Cannot see or move. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
 
 Waking 1659: recall("summary") and play read. Still no status, wait or act in my tool list. Cannot see or move. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
