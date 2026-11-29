@@ -71,3 +71,6 @@
 - 09:01 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie behind me. I am fighting it here."}
 - 09:01 act: {"actions":[{"do":"attack","target":"zombie"}]}
 - 09:01 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
+- 09:14 say: {"text":"Trini here, alone at -991,68,-3079, dusk. No weapon, health 20. If anyone is near, say so and come into reach."}
+- 09:54 act: {"say":"Trini here, at -991,68,-3079, alone and unarmed. It is dusk and I will hold here until morning. Anyone in reach by daylight, I would welcome company.","intent":{"goal":"hold_until_daylight","p
+- 10:26 say: {"text":"Trini, at -991,68,-3079. Alone and unarmed. If you are near and friendly, please come by. I will not walk the dark."}

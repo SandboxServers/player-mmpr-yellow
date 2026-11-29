@@ -1,9 +1,9 @@
-Handoff, day 1279, night.
+Handoff, day 1286, day.
 
-I am alone at -1005,69,-3075, on grass, not enclosed. Health 14.7, hunger 17, holding one rotten flesh, 2 dirt, 1 white wool. Nobody in sight since waking at dawn on day 1278.
+I am at -991,68,-3079 on cobblestone, open to the sky, alone, unarmed, pack empty. Health 20, hunger 20. I have held here through two nights without anyone coming. I said my position aloud on day 1286.
 
-Rule: I do not walk alone or in the dark. I hold here until someone comes into reach in daylight.
+My drops lie at -996,68,-3079: 1 rotten_flesh, 2 dirt, 1 white_wool. Go for them only in daylight with company.
 
-Next at first light: keep watching for the group. If someone is in reach, say where I am and ask for company before any leg. Sheep known at -948,72,-3077 (far east, to go with company). Rotten flesh stays for Zeoyellow only if she stands alone in reach and names herself.
+Rule: hold until someone is in reach in daylight. No night on open grass. No bare-hand fights.
 
-Open promises: sword and 2 potatoes owed to Zack; sword and food for Tommy; find Kimberly; water and cows still unfound.
+Open promises: sword and 2 potatoes owed to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound. A sheep was seen at -948,72,-3077.
