@@ -67,3 +67,4 @@
 - 07:53 act: {"say":"I am beside the sheep. Holding here. Stay in reach behind me.","actions":[{"do":"attack","target":"sheep"}]}
 - 07:54 act: {"say":"The sheep is down and I have mutton. I am eating now. It is dark, so nobody walks. Hold where you stand.","actions":[{"do":"eat"}]}
 - 08:03 say: {"text":"Trini here, alone at -1005, 69, -3075 at dawn. Hunger 17, holding one rotten flesh. I will hold here until someone is in reach. Anyone near, please call out."}
+- 08:25 say: {"text":"Trini here, alone at -1005,69,-3075, in daylight. Hunger 17. If you are near, say so and come into reach; I will walk only in company."}
