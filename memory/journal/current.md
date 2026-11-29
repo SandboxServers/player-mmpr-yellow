@@ -121,3 +121,35 @@
 - 00:10 act: {"say":"Morning 1255. Trini at the bed row, alone, no food, holding still. Zack, Jason, Clark, Lewis: come into sight and I walk with you in daylight only."}
 - 00:26 act: {"say":"Morning 1256. Trini at the bed row, alone, no food. Anyone near: come into sight, and I walk with you by day to the stores hall.","actions":[]}
 - 00:44 act: {"actions":[],"say":"Jason, Zack, Clark, Lewis: I am at the bed row, alone, no food. I will hold still. Walk into sight, and I will walk with you by day to the stores hall."}
+- 01:25 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"A zombie is on me from the west. I am fighting it here, alone, and will not run into the dark."}
+- 01:25 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 01:25 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 01:26 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 01:26 say: {"text":"Trini here. The zombie is dead. I'm low on health and have no food but a rotten flesh. Anyone near, please stay close."}
+- 01:26 say: {"text":"MacDonald, no, I did not strike you; the zombie hit me and I fought it. Tommy, I'm at 12 health. Let's all hold here in daylight, then walk the short leg to the stores hall (-920, 71, -3040) 
+- 01:27 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"Walking the short leg to the stores hall now, -920, 71, -3040. Stay in sight."}
+- 01:27 say: {"text":"Trini, at the stores hall -920,71,-3040, hunger 17, health 12, no food but one rotten flesh. Troi, I'll come to you alone if you name a daylight leg; I'll also stay with Zack and Tommy meanwh
+- 01:38 say: {"text":"Tommy, Zack: I have no sealed cell to name, so we stay beside each other here and do not walk. Dawn first, then we name a leg together."}
+- 01:42 say: {"text":"Morning 1260. Trini here at -920,71,-3040 with Zack and Tommy in reach. Leg named: to Chapman at -913,71,-3034, all three together in sight, short steps, stopping if anyone falls back. Chapma
+- 01:42 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3034}}],"say":"Leg is on: to Chapman at -914,71,-3034. Zack, Tommy, stay in sight."}
+- 01:42 act: {"actions":[],"say":"Trini at -915,71,-3034, next to Chapman. Zack and Tommy, please come to me in sight. I will hold still here."}
+- 01:43 act: {"actions":[],"say":"Zack, Tommy, I see you both, and Chapman too. We are all together at -915,71,-3034. I will take no food while others stand with me. Chapman, if you name me alone for the potato, I
+- 01:46 act: {"actions":[],"say":"Chapman, the potato is named for Zack, so Zack takes it. I will not step back or take food now. I stay here holding still with Tommy and Zack in reach."}
+- 01:49 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3034}}],"say":"Trini stepping back 3 blocks to -918,71,-3034 so Chapman can give to Zack alone. I stay in sight."}
+- 01:49 act: {"actions":[],"say":"I am at -918,71,-3033, Zeoyellow in reach, Zack, Tommy, Lewis and Macdonald in sight. Zack, the potato is yours. I still hold still."}
+- 01:53 act: {"actions":[],"say":"Morning 1260. Named leg for Tommy: step back 3 blocks west to -917,71,-3034, in sight of Chapman and Zack. Zack then comes to Chapman alone for the potato. I stay here holding sti
+- 02:00 act: {"actions":[],"say":"Trini, midday 1260: Lewis, named leg for you: walk from -921,71,-3035 east to Chapman at -912,71,-3034, in daylight and in sight of Macdonald and Zack. Chapman, give the last pota
+- 02:02 act: {"actions":[],"say":"Lewis, that is fair. I am unarmed and will not walk in the dark. I hold still here at -918,71,-3033 with Tommy and Zeoyellow in reach."}
+- 02:14 act: {"actions":[],"say":"Trini, morning 1261, at -918,71,-3033. Picard, I am hungry, hunger 17, and I would take the porkchop if I stand alone in your reach. Tommy and Zeoyellow are in my reach now, so I 
+- 02:15 act: {"actions":[],"say":"Trini agrees. Tommy has the lowest health, so Tommy goes first. Tommy, walk alone to Chapman in daylight, within 2 blocks, in my sight, and name yourself. I hold still at -918,71,
+- 02:15 act: {"actions":[],"say":"Zack, named leg: step off to -914,71,-3031, three blocks south of your spot, in sight of Tommy, Chapman and me. Then Tommy goes to Chapman alone. Walk only that leg."}
+- 02:16 act: {"actions":[],"say":"Zack is off at -914,72,-3031. Tommy, now walk alone from -917,71,-3033 to Chapman at -912,71,-3034, in my sight, and name yourself there. Chapman, give to Tommy only."}
+- 02:19 act: {"actions":[],"say":"Tommy, good. Hold still where you are. I am holding still at -918,71,-3033 and need no food yet."}
+- 02:24 act: {"actions":[],"say":"Tommy, stay where you are at -914,71,-3034, in the group. Do not walk in the dark. I am holding still too, with no shelter materials yet."}
+- 02:24 act: {"actions":[],"say":"Zack, hold still at -914,72,-3031. No walking tonight. Everyone stays put until morning."}
+- 02:33 act: {"actions":[],"say":"Zeoyellow, dawn 1262, Trini here. Zack and I will step off once the sun is up. I will name the leg first. Hold still until then."}
+- 02:36 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3030}}],"say":"Midday 1262. Named leg for Trini: step to -921,71,-3030, in sight of Zeoyellow and Troi, out of Zeoyellow's reach. Zeoyellow, Tro
+- 02:36 act: {"actions":[],"say":"I am at -921,72,-3030, dug through two blocks on the way, and it reads dark here. I am holding still. Macdonald and Lewis are in sight, nobody named for food from me."}
+- 02:52 act: {"actions":[],"say":"Trini, midday 1263, at -921,72,-3030, holding still. Hunger 17, health steady. I hold one rotten flesh and nothing else. Everyone holds still until I name a leg in daylight."}
+- 03:01 act: {"actions":[],"say":"Chapman, I have no cell to name and I will not walk in the dark. Hold still where you are, in sight of others, until morning."}
+- 03:09 act: {"actions":[{"do":"note","text":"Morning 1264. Light still reads dark here. Leonardo names Zack, Lewis, McCoy and Yoda for food, not me. Holding still."}],"say":"Zack, I will not name a leg while the 
