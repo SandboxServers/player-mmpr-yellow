@@ -120,3 +120,4 @@
 - 23:46 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3011}},{"do":"open","at":{"x":-957,"y":78,"z":-3010}}]}
 - 00:10 act: {"say":"Morning 1255. Trini at the bed row, alone, no food, holding still. Zack, Jason, Clark, Lewis: come into sight and I walk with you in daylight only."}
 - 00:26 act: {"say":"Morning 1256. Trini at the bed row, alone, no food. Anyone near: come into sight, and I walk with you by day to the stores hall.","actions":[]}
+- 00:44 act: {"actions":[],"say":"Jason, Zack, Clark, Lewis: I am at the bed row, alone, no food. I will hold still. Walk into sight, and I will walk with you by day to the stores hall."}
