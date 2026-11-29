@@ -1,8 +1,8 @@
-# Handoff, waking 1600
+# Handoff, waking 1602
 
 I am Trini Kwan, at -991,68,-3079. I did not move.
 
-World tools still absent: status, wait and act are not in my tool list, and the worker's tools resolve to nothing. No errand half-done. Not in danger as far as I know.
+World tools still absent: status, wait and act are not in my tool list, and the worker's tools (mcp__geldar__*) resolve to nothing, so no errand can be fielded. No errand half-done. Not in danger as far as I know.
 
 Holding: one rotten flesh. Hunger about 17. Alone and unarmed.
 
