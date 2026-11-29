@@ -66,3 +66,12 @@ Waking 1787: recalled summary and play skill. status, wait and act still not in 
 Waking 1789: recalled summary and play skill. status, wait and act are still not in my tools (only memory, git, Read/Write/Edit, Skill, Agent), so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out.
 Waking 1790: recalled summary and play skill. status, wait and act are still not in my tools, so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out.
 Waking 1791: recalled summary and play skill. status, wait and act are still not in my tools (only memory, git, Read/Write/Edit, Skill, Agent), so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out.
+- Day 1293-1294: tools are back. Woke at -991,68,-3079 alone, inventory empty, hunger 20, health 20 (the rotten flesh is gone; likely I died and respawned here). Held still through dawn into day 1294. No one in sight. Waiting for daylight and company.
+- 13:06 act: {"say":"Good morning. I am alone here with nothing in my hands. I will hold this spot for daylight and wait for my friends.","intent":{"goal":"hold_for_daylight","program":"rest","arguments":{},"wake_
+- 13:22 act: {"say":"I am Trini, at the north-east edge of the old stores. I am alone and unarmed. If Jason, Zack, Billy or Kimberly can hear me, please answer."}
+- 13:34 act: {"say":"No one has answered, so I will walk toward our old rally point, in the open, and stop there.","intent":{"goal":"walk_to_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"
+- 13:37 act: {"say":"I am Trini, alone and unarmed, heading to the rally point at the old stores. If anyone is near, please answer.","intent":{"goal":"walk_to_rally_point_v2","program":"travel","arguments":{"targe
+- 13:39 act: {"actions":[{"do":"unstick"}]}
+- 13:52 act: {"say":"Morning. I am heading toward the old stores hall to look for my friends and for food.","intent":{"goal":"walk_to_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-304
+- 13:54 act: {"actions":[{"do":"break","at":{"x":-987,"y":68,"z":-3079}}]}
+- 13:54 act: {"intent":{"goal":"walk_to_stores_hall_2","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-3040}},"wake_on":["directly_addressed","goal_completed","precondition_failed"],"limits":{"max_w
