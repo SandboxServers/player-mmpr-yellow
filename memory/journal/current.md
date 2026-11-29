@@ -98,3 +98,4 @@ waking 1566: play skill opened; status, wait and act still absent. Worker errand
 waking 1568: play skill opened; status, wait and act still absent from my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1569: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1570: play skill opened; status, wait and act still absent from my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
+waking 1571: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Summary still says bed row; journal is the true place.
