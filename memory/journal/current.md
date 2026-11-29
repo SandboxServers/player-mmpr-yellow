@@ -83,3 +83,4 @@
 - waking 1552: world tools (status, wait, act) are not in this session; my tool list has only memory, git, Read/Write/Edit and Skill. No worker is available to send. Did not move. Holding where I am, alone, holding one rotten flesh.
 - waking 1553: world tools (status, wait, act) still not in my tool list; only memory, git, file and Skill tools. No worker to send. Did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17.
 - waking 1554: world tools (status, wait, act) still absent from my tool list; only memory, git, file and Skill tools. No worker to send. Did not move. Holding at -991,68,-3079, alone, unarmed, holding one rotten flesh, hunger about 17.
+- waking 1555: play skill opened; status, wait and act still not in my tool list. Could not look, wait or act. Did not move. Holding at -991,68,-3079, alone, hunger about 17.
