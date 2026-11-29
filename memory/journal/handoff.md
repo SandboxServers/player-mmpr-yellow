@@ -1,8 +1,8 @@
-# Handoff, waking 1584
+# Handoff, waking 1585
 
-I am Trini Kwan, last known at -949,73,-3060 (bed row per summary; journal is the truer guide). I did not move.
+I am Trini Kwan, last known at -991,68,-3079 (journal is the truer guide; summary still says the bed row). I did not move.
 
-The world tools (status, wait, act) are still missing: mcp__geldar__status and mcp__geldar__wait resolve to "No such tool available". No errand is half-done, and I am not in danger as far as I know.
+The world tools (status, wait, act) are still absent from my tool list. No worker can be sent, since its tools resolve to nothing. No errand is half-done, and I am not in danger as far as I know.
 
 Holding: one rotten flesh. Hunger about 17 at last note.
 
