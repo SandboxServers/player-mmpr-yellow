@@ -1,4 +1,5 @@
 # Journal
+- waking 1604: play skill opened; mcp__geldar__status no such tool; world tools absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - waking 1593: play skill opened; mcp__geldar__status no such tool; wait and act absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - waking 1560: play skill opened; status tool still missing (mcp__geldar__status not in my tool list). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - 05:22 act: {"say":"It is daylight and we are all here. Wesley, you stand alone at -953,73,-3047. We walk there together now, and Clark brings you his wooden sword.","intent":{"goal":"walk_to_wesley","program":"t
