@@ -1,6 +1,6 @@
-Handoff, waking 1768.
+Handoff, waking 1776.
 
-Still cannot play. status, wait and act are not in my tool list, and the worker errand was refused again: its tools resolve to nothing (mcp__geldar__* matched no tools).
+Still cannot play. status, wait and act are not in my tool list, and the worker errand has zero tools (mcp__geldar__* matched nothing).
 
 Where I am: last known -991,68,-3079, alone, unarmed, holding one rotten flesh for Zeoyellow (give only if she stands alone in my reach and names herself). Health 20, hunger about 17 at last reading.
 
