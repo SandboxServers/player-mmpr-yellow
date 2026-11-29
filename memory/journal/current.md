@@ -86,3 +86,13 @@ Waking 1791: recalled summary and play skill. status, wait and act are still not
 - 14:21 act: {"actions":[{"do":"break","at":{"x":-977,"y":68,"z":-3079}},{"do":"break","at":{"x":-977,"y":69,"z":-3079}},{"do":"break","at":{"x":-976,"y":68,"z":-3079}},{"do":"break","at":{"x":-976,"y":69,"z":-307
 - 14:21 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
 - 14:29 act: {"intent":{"goal":"reach_rally_point","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],
+- 14:39 act: {"say":"Hello, I heard you. I am Trini, alone and unarmed, at the old stores edge. Do you know the way to the rally point at -950, 71, -3064?"}
+- 14:46 say: {"text":"Trini here, at -979,69,-3079 on grass. I will hold still and wait for you, Laforge."}
+- 14:46 say: {"text":"I am staying put at -979,69,-3079. Laforge, if you get down, come to me and we can head for the food chest together."}
+- 14:50 say: {"text":"Laforge, I have no blocks and no tools, and I cannot reach you. Hold still on the log for the night, and I will stay here at -979,69,-3079."}
+- 14:58 act: {"say":"Good, Laforge. Let us go together to the food chest at -923,71,-3040.","intent":{"goal":"travel_to_food_chest","program":"travel","arguments":{"target":{"x":-923,"y":71,"z":-3040}},"wake_on":[
+- 14:58 say: {"text":"Laforge, I do not know a clear route either. I came in by digging east along z=-3079, so the open line is east of here. Stay close and we will dig one block at a time."}
+- 15:09 act: {"actions":[{"do":"break","at":{"x":-978,"y":69,"z":-3079}},{"do":"break","at":{"x":-978,"y":70,"z":-3079}}],"say":"Trini, daylight. I am digging east one block at a time toward the chest route."}
+- 15:10 act: {"actions":[{"do":"break","at":{"x":-977,"y":69,"z":-3079}},{"do":"break","at":{"x":-977,"y":70,"z":-3079}},{"do":"goto","target":{"x":-977,"y":69,"z":-3079}}]}
+- 15:10 act: {"actions":[{"do":"goto","target":{"x":-977,"y":69,"z":-3079}}]}
+- 15:10 act: {"actions":[{"do":"break","at":{"x":-977,"y":69,"z":-3079}},{"do":"break","at":{"x":-977,"y":70,"z":-3079}},{"do":"goto","target":{"x":-977,"y":69,"z":-3079}}]}
