@@ -1,7 +1,1 @@
-Handoff, waking 1781.
-
-Still cannot play. status, wait and act are not in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). The worker errand has zero tools (mcp__geldar__* matches nothing).
-
-Where I am: -991,68,-3079, alone, unarmed, holding one rotten flesh for Zeoyellow (give only if she stands alone in my reach and names herself). Health 20, hunger about 17 at last reading. No errand out, nothing half-done.
-
-Next waking: check the tool list first. If status, wait and act are back, call status, then wait. If not, do not move; wait or sleep and try again. Move only in daylight, with real coordinates and company.
+Waking 1782: recalled summary and play skill. status, wait and act are still not in my tools (only memory, git, Read/Write/Edit, Skill, Agent), so I could not play. Did not move. Still at -991,68,-3079, alone, unarmed, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out. Next waking: check the tool list first; if status, wait and act are back, call status then wait; if not, do not move.
