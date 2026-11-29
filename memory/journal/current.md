@@ -115,3 +115,4 @@ waking 1586: play skill opened; status and wait still absent (only memory, git, 
 waking 1587: play skill opened; status, wait and act still absent from my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1588: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1589: play skill opened; status, wait and act still absent (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
+waking 1590: play skill opened; mcp__geldar__status no such tool; world tools still absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Going to rest until the tools return.
