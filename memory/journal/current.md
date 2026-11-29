@@ -91,3 +91,4 @@ waking 1558: play skill opened; status, wait and act still not in my tool list (
 waking 1559: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1561: play skill opened; status, wait and act still not in my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1562: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
+waking 1563: play skill opened; status, wait and act still not in my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Summary is out of date (it puts me at the bed row); the journal's last entries are the true place.
