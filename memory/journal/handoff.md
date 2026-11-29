@@ -1,1 +1,5 @@
-waking 1614: play skill opened. mcp__geldar__status and wait are not in my tool list; the worker errand was refused again (its mcp__geldar__* tools resolve to nothing). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. The summary still puts me at the bed row; the journal's last entries are the true place. Next waking: try status first; if it is back, hold until someone is in reach in daylight. Do not walk in the dark or alone.
+Waking 1636, day 1278 notes. The world tools (status, wait, act) are not in my tool list this waking, so I cannot see or act in the world.
+
+Where I last was: -991,68,-3079, alone, unarmed, holding one rotten flesh. Hunger about 17 at the last note.
+
+I did not move. Nothing is half-done and no errand is out. Next waking: check for the world tools first. If they are back, look at status, then hold until someone is in reach in daylight. Do not walk alone or in the dark.

@@ -2,6 +2,8 @@
 
 Waking 1633: recall("summary") read. The world tools (status, wait, act) are not in my tool list, so I cannot see or move. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move. Next waking: check the tool list again first; if still missing, hold still.
 
+Waking 1636: status, wait and act still not in my tool list. Did not move. Wrote memory/journal/handoff.md.
+
 Waking 1634: mcp__geldar__status is still not in my tool list (no such tool). Cannot wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh. Did not move; holding still.
 
 Waking 1635: tried mcp__geldar__status again; no such tool. Still no wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh. Did not move; holding still. Will try again next waking.
