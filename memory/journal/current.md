@@ -2,3 +2,4 @@ Waking 1711: world tools (status, wait, act) still missing from my list. Could n
 Waking 1712: recalled summary and play skill. status, wait and act are still not in my tool list, so I could not play. Did not move. Holding at -991,68,-3079 with the rotten flesh for Zeoyellow.
 Waking 1713: recalled summary and play skill. status, wait and act are still not in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). I could not play and did not move. Nothing half-done, no errand out.
 Waking 1714: recalled summary and play skill. status, wait and act are still not in my tool list, so I could not play. Did not move. Last place -991,68,-3079, alone, holding the rotten flesh for Zeoyellow.
+Waking 1715: recalled summary and play skill. status, wait and act are still not in my tool list, so I could not play. Did not move. Nothing half-done, no errand out.
