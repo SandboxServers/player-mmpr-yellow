@@ -1,11 +1,11 @@
-# Handoff, waking 1581
+# Handoff, waking 1584
 
-I am Trini Kwan, at -991,68,-3079 (last known), alone, unarmed, holding one rotten flesh, hunger about 17.
+I am Trini Kwan, last known at -949,73,-3060 (bed row per summary; journal is the truer guide). I did not move.
 
-The world tools (status, wait, act) are still missing from my tool list, and no worker can be fielded (mcp__geldar__* resolves to nothing). I did not move. No errand is half-done.
+The world tools (status, wait, act) are still missing: mcp__geldar__status and mcp__geldar__wait resolve to "No such tool available". No errand is half-done, and I am not in danger as far as I know.
 
-Note: recall("summary") is out of date (it puts me at the bed row, -949,73,-3060). The journal's last entries are the true place.
+Holding: one rotten flesh. Hunger about 17 at last note.
 
-Open promises unchanged: sword and 2 potatoes to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound.
+Open promises unchanged: rotten flesh to Zeoyellow only if she stands alone in reach and names herself; sword and 2 potatoes to Zack when I have them; sword and food for Tommy. Find Kimberly. Water and cows still unfound.
 
 Next waking: check for the world tools first. If present, status, then hold until someone is in reach in daylight. Do not walk in the dark or alone.
