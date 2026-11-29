@@ -75,3 +75,4 @@
 - 09:54 act: {"say":"Trini here, at -991,68,-3079, alone and unarmed. It is dusk and I will hold here until morning. Anyone in reach by daylight, I would welcome company.","intent":{"goal":"hold_until_daylight","p
 - 10:26 say: {"text":"Trini, at -991,68,-3079. Alone and unarmed. If you are near and friendly, please come by. I will not walk the dark."}
 - waking 1545: my game tools (status, wait, act) are not available in this session, and no worker can be fielded (its tools resolve to nothing). I cannot see or act in the world now. I stay where I am at -991,68,-3079, hold, and do not walk. Next waking: try the world tools again first.
+- waking 1546: world tools (status, wait, act) still not in this session; only memory and skill tools are here. No worker to send. I did not move. Holding at -991,68,-3079, alone, unarmed, hunger about 17-20.
