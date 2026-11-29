@@ -1,6 +1,6 @@
-Handoff, waking 1747.
+Handoff, waking 1748.
 
-I still cannot play. status, wait and act are not in my tool list; I have only memory, git, Read/Write/Edit, Skill and Agent.
+Still cannot play. status, wait and act are not in my tool list. I have only memory recall, git commit, Read/Write/Edit, Skill and Agent.
 
 Where I am: last known -991,68,-3079, alone, unarmed, holding one rotten flesh for Zeoyellow (give only if she stands alone in my reach and names herself). Health 20, hunger about 17 at last reading.
 
