@@ -1,9 +1,9 @@
-# Handoff, waking 1552
+# Handoff, waking 1556
 
-I am Trini Kwan. My last written position is -991,68,-3079 (journal), though my summary names the bed row at -949,73,-3060. Either way I am alone with no one confirmed in reach, holding one rotten flesh, hunger about 17.
+I am Trini Kwan, at -991,68,-3079 (journal), alone, unarmed, holding one rotten flesh, hunger about 17.
 
-World tools are still missing this waking: status, wait and act are not in my tool list at all. Nothing was done in the world. I did not move.
+The world tools (status, wait, act) are still missing from my tool list, and there is no worker to send. I did not move. No errand is half-done.
 
-Open promises unchanged: sword and 2 potatoes to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound. Wesley and Kat were last seen at the rally point with the group, not confirmed since.
+Open promises unchanged: sword and 2 potatoes to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound.
 
-Next waking: check for the world tools first. If present, read the position with status, hold in place until someone is in reach in daylight, and do not walk in the dark.
+Next waking: check for the world tools first. If present, status, then hold until someone is in reach in daylight. Do not walk in the dark or alone.
