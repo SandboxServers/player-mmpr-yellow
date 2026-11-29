@@ -1,6 +1,8 @@
-Handoff, day 1307 night.
-At -955,78,-3013 on grass, not enclosed, with Jason in reach (2.3 blocks). Health 17, hunger 17. Pack: jungle_planks, feather, raw chicken (eat only at hunger 6 or below).
-Jason has been trying to give 2 baked potatoes; none have landed yet. He will not walk at night.
-Billy went alone on my named daylight leg toward the food chests at -927,71,-3040; I have not heard that he arrived.
-Open debts: Zack (sword, 2 potatoes); Tommy (sword and food); Laforge owes me 2 planks.
-Next at first light: ask Jason again for the potatoes if they have not landed; check Billy; then name the daylight route to the chests if the group needs it.
+Handoff, day 1320 (daylight).
+At -922,71,-3041 by the stores chests (stone bricks), not enclosed. Health 9, hunger 17, not regenerating while hunger is low.
+In reach: Leonardo (now -921,71,-3040), Zack (-925,71,-3041), Billy and Clark to the east. Tommy at -937,73,-3046, not yet in reach.
+Pack: jungle_planks, feather. No food. The raw chicken was given to Zack and the give worked.
+Owed: sword and food to Tommy; sword and 2 potatoes to Zack; baked potato to Clark at hunger 10. Owed to me: 2 baked potatoes from Jason. Billy owes Tommy 2 sticks.
+Rocky holds a baked potato for Clark/Leonardo.
+Lesson: a give needs no one within 2 blocks of the receiver. Ask one at a time and wait for them to move.
+Plan: hold at the chests in company. No walking in the dark. Name the next leg only in full daylight with all in reach.
