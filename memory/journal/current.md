@@ -66,3 +66,4 @@
 - 07:53 act: {"say":"All nine in reach. GO for the sheep, one short leg. Walk behind me to -948,72,-3076. Then I attack the sheep and we eat before dark. Do not walk ahead of me.","actions":[{"do":"goto","target":
 - 07:53 act: {"say":"I am beside the sheep. Holding here. Stay in reach behind me.","actions":[{"do":"attack","target":"sheep"}]}
 - 07:54 act: {"say":"The sheep is down and I have mutton. I am eating now. It is dark, so nobody walks. Hold where you stand.","actions":[{"do":"eat"}]}
+- 08:03 say: {"text":"Trini here, alone at -1005, 69, -3075 at dawn. Hunger 17, holding one rotten flesh. I will hold here until someone is in reach. Anyone near, please call out."}

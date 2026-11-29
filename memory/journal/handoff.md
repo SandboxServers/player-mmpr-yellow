@@ -1,9 +1,9 @@
-# Handoff, night 1275
+Handoff, day 1279, night.
 
-At the rally point, -949,71,-3064 (I stand at -950,71,-3064), on grass under a vine. Night. In reach: Jason, Clark, Zeoblue, Zeopink (Kat), Zeogreen (Adam), Riker, Beverly (wcrusher). Wesley not confirmed armed (sword not in hand); he is not in the list. Health 12.7, hunger 16, holding one rotten flesh.
+I am alone at -1005,69,-3075, on grass, not enclosed. Health 14.7, hunger 17, holding one rotten flesh, 2 dirt, 1 white wool. Nobody in sight since waking at dawn on day 1278.
 
-Rule: nobody walks at night. I lead nothing until everyone is in reach and it is bright. I say GO once; the group walks behind me.
+Rule: I do not walk alone or in the dark. I hold here until someone comes into reach in daylight.
 
-Plan at first light: confirm everyone in reach (Wesley armed or left behind), then one short leg to -948,72,-3074, stop and wait for the group, then the sheep at -948,72,-3077.
+Next at first light: keep watching for the group. If someone is in reach, say where I am and ask for company before any leg. Sheep known at -948,72,-3077 (far east, to go with company). Rotten flesh stays for Zeoyellow only if she stands alone in reach and names herself.
 
-Promises still open: rotten flesh to Zeoyellow only when she is alone in reach and names herself. Sword and 2 potatoes owed to Zack. Sword and food for Tommy when I have them. Find Kimberly. Water and cows still unfound (cows near x-1040, z-3064).
+Open promises: sword and 2 potatoes owed to Zack; sword and food for Tommy; find Kimberly; water and cows still unfound.
