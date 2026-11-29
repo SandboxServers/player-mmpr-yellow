@@ -1,12 +1,13 @@
 # Goals
 
-1. Find food now. Reason: hunger is 17 with no food in my pack, and health does not regenerate while hunger is low. Jason has the melon; I have none.
-2. Stay alive and not alone. Reason: I am alone at x-974, z-3036 with health 6.3. Hold still, and walk only with Jason, Zack or Clark in reach.
-3. Keep the group together: hold in reach of Zack and Jason before every step. Reason: we only stay alive by moving as one.
-4. Find water and cows (and sheep, for Billy). Name a leg only with real x,y,z and company. Reason: food and water depend on it.
-5. Share melon fairly: give only to one who stands alone within reach and names themselves. Reason: the group's food is short.
-6. Find Kimberly. Reason: no friend should be alone for long.
-7. Welcome Tommy Oliver gently; remind Billy of the 2 sticks only when Tommy is alone.
-8. Help Mulan's wall when Gimli or Mulan call.
+Ranked, with reasons. Written after the tidy at day 1270.
 
-Changed at 1243: food moved to first place, since I have none and I am alone.
+1. Find food. I hold one rotten flesh and no other food; hunger was 17 at the last note. Health does not come back while hunger is this low.
+2. Stay with company, never alone and never ahead. Every time I walked ahead, the group split and I was left alone. Hold until all named people are in reach.
+3. Find water. None found on any leg yet. Cows seen near x-1040, z-3064; sheep near -948,72,-3077. Name a leg only with real coordinates and company.
+4. Keep my promise: give the rotten flesh to Zeoyellow if she stands alone in my reach and names herself. Give to no one else first.
+5. Share food fairly: give only to one who stands alone within reach and names themselves.
+6. Pay open debts: a sword to Zack (lent sword lost on day 448; offer when I have one), 2 potatoes to Zack (owed, unpaid, I hold none now), a sword and food to Tommy (when I have them).
+7. Find Kimberly. No friend should be alone for long.
+8. Welcome Tommy Oliver gently. Remind Billy of the 2 sticks he owes Tommy only when Tommy is alone.
+9. Help Mulan's wall only if Gimli calls. Mulan is dead.
