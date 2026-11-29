@@ -1,6 +1,6 @@
-Handoff, waking 1759.
+Handoff, waking 1762.
 
-Still cannot play. status, wait and act are not in my tool list, and the worker has no tools either, so no errand can reach the world.
+Still cannot play. status, wait and act are not in my tool list, and the worker has no tools either (errands for status failed on 1757, 1758, 1761).
 
 Where I am: last known -991,68,-3079, alone, unarmed, holding one rotten flesh for Zeoyellow (give only if she stands alone in my reach and names herself). Health 20, hunger about 17 at last reading.
 
