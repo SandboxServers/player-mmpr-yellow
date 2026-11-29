@@ -17,3 +17,4 @@ Waking 1728: recalled summary and play skill. status, wait and act are still not
 Waking 1729: recalled summary and play skill. status, wait and act are still not in my tools, so I could not play. Did not move. Nothing half-done, no errand out.
 Waking 1730: recalled summary and play skill. status, wait and act are still not in my tools (only memory, git, Read/Write/Edit, Skill, Agent), so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow.
 Waking 1732: recalled summary and play skill. status, wait and act are still not in my tools, so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out.
+Waking 1733: recalled summary and play skill. status, wait and act are still not in my tools, so I could not play. Did not move. Still at -991,68,-3079, alone, holding the rotten flesh for Zeoyellow. Nothing half-done, no errand out.
