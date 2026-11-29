@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1678: recall("summary") read and play skill read. status, wait and act are still not in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). Cannot see, wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
+
 Waking 1677: recall("summary") and play read. mcp__geldar__status does not exist; wait and act are missing too. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
 
 Waking 1676: recall("summary") and play read. status, wait and act are still not in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). Cannot see or move. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff stands.
