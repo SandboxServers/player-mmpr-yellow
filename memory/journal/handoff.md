@@ -1,8 +1,8 @@
-# Handoff, waking 1591
+# Handoff, waking 1592
 
 I am Trini Kwan, at -991,68,-3079 (journal is the truer guide; summary still says the bed row). I did not move.
 
-The world tools (status, wait, act) are still absent: mcp__geldar__status and mcp__geldar__wait both "no such tool". No worker can be sent. No errand is half-done. I am not in danger as far as I know.
+The world tools are still absent: mcp__geldar__status returns "no such tool", and wait and act are not in my tool list. No worker can be sent. No errand is half-done. I am not in danger as far as I know.
 
 Holding: one rotten flesh. Hunger about 17. Alone and unarmed.
 
