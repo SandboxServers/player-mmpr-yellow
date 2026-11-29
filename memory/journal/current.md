@@ -1,4 +1,5 @@
 # Journal
+- waking 1560: play skill opened; status tool still missing (mcp__geldar__status not in my tool list). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - 05:22 act: {"say":"It is daylight and we are all here. Wesley, you stand alone at -953,73,-3047. We walk there together now, and Clark brings you his wooden sword.","intent":{"goal":"walk_to_wesley","program":"t
 - 05:22 act: {"say":"I walked ahead of you, and I am sorry. Wesley, come back with us to the row. Clark, the sword is for Wesley in company.","intent":{"goal":"return_to_row_with_group","program":"travel","argumen
 - 05:25 I walked ahead to Wesley alone (broke my rule), then walked back to the row with the group. Wesley stays at -953,73,-3047, 14 blocks off, not in reach. Holding at the row for him.
