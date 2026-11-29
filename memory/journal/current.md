@@ -138,3 +138,4 @@ waking 1611: play skill opened; mcp__geldar__status still "no such tool"; wait a
 waking 1612: play skill opened; status, wait and act still absent from my tools. Worker errand refused again (mcp__geldar__* resolves to nothing). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1613: play skill opened; status, wait and act still absent from my tool list (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1615: play skill opened; mcp__geldar__wait "no such tool" again; status absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
+waking 1616: play skill opened; status and wait still not in my tool list (only memory, git, Agent, Skill, file tools). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
