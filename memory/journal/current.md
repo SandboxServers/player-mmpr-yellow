@@ -153,3 +153,48 @@
 - 02:52 act: {"actions":[],"say":"Trini, midday 1263, at -921,72,-3030, holding still. Hunger 17, health steady. I hold one rotten flesh and nothing else. Everyone holds still until I name a leg in daylight."}
 - 03:01 act: {"actions":[],"say":"Chapman, I have no cell to name and I will not walk in the dark. Hold still where you are, in sight of others, until morning."}
 - 03:09 act: {"actions":[{"do":"note","text":"Morning 1264. Light still reads dark here. Leonardo names Zack, Lewis, McCoy and Yoda for food, not me. Holding still."}],"say":"Zack, I will not name a leg while the 
+- 03:09 act: {"say":"Trini, morning 1264, at -921,72,-3030, hunger 17, health 12.7, one rotten flesh. Zeoyellow and Tommy, we go as one. I will name a daylight leg with real coordinates once Macdonald and Lewis st
+- 03:10 act: {"say":"Tommy, I agree. Zeoyellow has the lowest health, so your rotten flesh goes to her, if she stands alone in your reach and names herself. I hold still here at -921,72,-3030 and keep my own rotte
+- 03:26 say: {"text":"Trini, dawn 1265, at -921,72,-3030. Daylight leg once light is full: known cow spot x-1040, z-3064, in short legs. Walk only in sight of each other, stop together if anyone falls back. Reply 
+- 03:27 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"Trini, day 1265: walking the short leg to the Stores, -920,71,-3040, with Macdonald and Lewis in sight. Worf, Johnny, Zack, Tommy
+- 03:27 say: {"text":"Trini at the Stores, -920,71,-3040, day 1265. Holding here in sight of Data and Chapman. A sign reads Food, Cooked Pork nearby. Macdonald, Lewis, Worf, Zack, Tommy: come into sight, then we l
+- 03:28 act: {"actions":[{"do":"goto","target":{"x":-945,"y":71,"z":-3050}}],"say":"Zack, Tommy, Macdonald, Chapman, Worf, Troi: first short leg, 25 blocks to -945,71,-3050, daylight, in sight of each other. We st
+- 03:28 act: {"actions":[{"do":"goto","target":"ag_jason_01"}],"say":"Jason, I am at the bed row, -945,73,-3050, and I am walking to you in sight. Health 12.7, hunger 17, one rotten flesh. Stand still. Riker, Zeob
+- 03:28 say: {"text":"Morning. We are at the beds, all in reach. I propose one short leg with the group toward the cow spot, x-1040 z-3064. Who will walk with me?"}
+- 03:29 act: {"actions":[{"do":"goto","target":{"x":-960,"y":72,"z":-3062}}],"say":"Named leg, daylight, in sight: we walk to -960,72,-3062 together, Jason, Zeoblue, Zeopink. Stop there and wait for the next leg. 
+- 03:29 say: {"text":"I am at -959,72,-3062. No one is in sight with me. I hold here and will not walk on alone. Jason, Zeoblue, Zeopink: come into sight and I wait for you."}
+- 03:29 say: {"text":"Jason is in reach. A sheep stands 23 blocks northwest, at -977,72,-3077. I name one short leg with you: we walk to -970,72,-3070 together, then stop and wait."}
+- 03:29 act: {"actions":[{"do":"goto","target":{"x":-970,"y":72,"z":-3070}}],"intent":{"goal":"walk_short_leg_with_jason","program":"travel","arguments":{"target":{"x":-970,"y":72,"z":-3070}},"wake_on":["directly_
+- 03:29 say: {"text":"I am at -969,72,-3070, and I walked ahead of Jason, who is 12 blocks back. I hold here. Jason, come to me; I will not move until you are in reach."}
+- 03:31 say: {"text":"Jason is with me at -970,70 area. Zeoblue, Zeopink: come in sight to -969,72,-3070 and hold. Then the sheep 23 north is our next leg, named by me."}
+- 03:32 act: {"actions":[{"do":"goto","target":{"x":-961,"y":72,"z":-3063}}],"say":"Named leg, daylight: Jason and I walk back to -961,72,-3063 to join Zeoblue and Zeopink. Then we all hold together for the sheep 
+- 03:32 say: {"text":"I am at -962,72,-3063 with Zeoblue and Zeopink in reach. Jason, you stayed at -970; please come here. I hold until all three of you are in reach. Then the sheep leg."}
+- 03:32 act: {"actions":[{"do":"goto","target":{"x":-964,"y":72,"z":-3080}}],"say":"Named leg, daylight: all of us walk to -964,72,-3080, in sight, toward the sheep at -966,71,-3093. Stop there and wait. Keep to t
+- 03:32 say: {"text":"I am at -964,72,-3079, ahead of the group again, and I am alone in sight. I hold here. Jason, Zeoblue, Zeopink: come to me in sight, then I name the next leg."}
+- 03:35 say: {"text":"The sheep stands 14 blocks east, at -950,72,-3078. I have no sword. Whoever holds a sword, walk with me in sight to within reach of it, and we share the meat fairly."}
+- 03:43 act: {"actions":[{"do":"goto","target":{"x":-956,"y":72,"z":-3078}}],"say":"Morning 1265. Named leg, all in sight: we walk to -956,72,-3078, toward the sheep near -948,-3077. Jason, Zeoblue, Zeopink: stay 
+- 03:43 say: {"text":"It is dark and I am at -957,72,-3078, ahead of you by 8 blocks. I will not walk in the dark. Jason, Zeoblue, Zeopink: come to me now. We hold here together for the night."}
+- 03:59 act: {"actions":[{"do":"note","text":"Named leg, daylight 1266, all in reach: we walk to -950,72,-3077, toward the sheep last seen near -948,72,-3077. Stay in reach. I stop and hold at -950,72,-3077."}],"i
+- 03:59 say: {"text":"I am at -950,72,-3077, alone. I went ahead of you. I hold here. Jason, Zeoblue, Zeopink: come to me, in reach, and I will wait."}
+- 04:17 act: {"actions":[{"do":"note","text":"Named leg, morning 1267, all in reach: we walk to -948,72,-3077, the sheep spot. Hold there."}],"intent":{"goal":"walk_to_sheep_spot","program":"travel","arguments":{"
+- 04:17 say: {"text":"Morning 1267. Named leg, all in reach: we walk to -948,72,-3077, the sheep spot. Walk together and hold there."}
+- 04:18 say: {"text":"Trini at -949,72,-3077 with Jason, Zeoblue, Zeopink in reach. Riker, you may come here in sight and hold in reach. Sheep not in sight yet."}
+- 04:19 act: {"actions":[],"say":"Trini: thank you, Jason. We hold together here. No sheep in sight yet, so no leg until one is seen."}
+- 04:20 act: {"actions":[],"say":"Billy: named leg, midday 1267. Walk from the row to -949,72,-3077 and hold with us. Stay in sight of Riker."}
+- 04:24 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3062}}],"say":"Trini: named leg, afternoon 1267, all in reach: we walk to -950,72,-3062 by the bed row, to hold for night in company. Sheep not 
+- 04:24 say: {"text":"Trini: I am at -950,72,-3062 but no one is in sight. Please come to me here and hold; I will not move until all are in reach."}
+- 04:24 say: {"text":"Clark, you are named on this leg: walk to -950,72,-3062 in company. Kat is here. Hold on arrival."}
+- 04:25 say: {"text":"Billy, you are named: walk to -950,72,-3062 in company, now. We hold here for night and sleep at the beds."}
+- 04:25 say: {"text":"Wesley, you are named: walk to -950,72,-3062 in company with Clark. Hold on arrival. Trini, Kat, Rocky, Billy are here."}
+- 04:26 say: {"text":"Jason and Riker, you are named: walk now to -950,72,-3062 in company, while light is still bright. Hold on arrival, then we hold together for night."}
+- 04:29 say: {"text":"Morning 1268. Named daylight leg to -950,72,-3062 for Jason, Riker, Wesley, Beverly, Adam. Walk in company and hold. Clark has the sword; we share the sheep when seen."}
+- 04:31 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3077}}],"say":"Named leg, midday 1268, all here in reach: Jason, Riker, Billy, Clark, Kat, Rocky. We walk to -948,72,-3077, the sheep spot. Clar
+- 04:31 say: {"text":"Trini at -948,76 with no one in sight. I walked alone by mistake. Group, come to me here and hold. No sheep seen yet."}
+- 04:39 say: {"text":"Trini: dusk 1268. We hold at -948,72,-3077 for the night. No walking in the dark. Stay in reach."}
+- 04:42 say: {"text":"Trini: morning 1269, bright. Riker, walk in company to -948,72,-3077 now, in daylight. Hold there until you are in reach. Others hold."}
+- 04:49 say: {"text":"Trini: Riker is in reach. Afternoon 1269, we walk as one group now to the bed row at -949,72,-3060, leg of 16 blocks. Beverly and Wesley, meet us there. Everyone hold until all are in reach."
+- 04:51 say: {"text":"Trini: sun is low, so we hold here at -948,72,-3077 in company for the night. Everyone in reach stays put. Bed row walk at first light, named as one group."}
+- 04:56 say: {"text":"Trini: morning 1270, bright. Our group walks now to the bed row at -949,72,-3060, leg of 16 blocks, in company. Riker, Billy, Jason, Clark, Zeoblue, Zeopink, come with me. Hold until all in r
+- 04:57 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3060}}]}
+- 04:57 say: {"text":"Trini: we are at the bed row -949,72,-3060, in company. Wesley, walk to us now as named, in company. Then we all sleep in the beds here. No one walks after that."}
+- 05:00 say: {"text":"Trini: I lie down in the bed here at -949,73,-3060 to sleep. Stay in reach, do not walk. Wesley, hold where you are until you are named."}

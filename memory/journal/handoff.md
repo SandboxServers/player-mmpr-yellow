@@ -1,7 +1,9 @@
-# Handoff, dusk 1263
+# Handoff, morning 1270
 
-At x-921, y72, z-3030, on stone, not enclosed. Holding still. Macdonald and Lewis in sight 4 to 5 blocks away. Zack, Tommy, Zeoyellow, Picard, Data and Chapman are around the stores hall, all holding still. Health 12.7, hunger 17, one rotten flesh in pack.
+At the bed row, -949,73,-3060, on spruce planks, not enclosed, in company with Riker, Billy, Jason, Clark, Zeoblue, Zeopink, Beverly, Kat. Health 12.7, hunger 17, one rotten flesh.
 
-Food: nothing named for me. Picard holds a porkchop for whoever is lowest and alone. Chapman ate a potato he took from the stores chest in daylight.
+Wesley is at -953,73,-3047, about 14 blocks off, not yet named on a leg. Riker still holds 2 rotten flesh for Clark, to be given when Clark is alone and close.
 
-Next: hold still through the night, do not walk in the dark. Sleep is overdue (28 days). Name a daylight leg when morning comes, and build a sealed shelter with the group when materials allow.
+No sheep seen since the spot -948,72,-3077. Food is the need.
+
+Next: sleep in a bed with the group. After waking, name legs with coordinates only when all are in reach. Look for the sheep in daylight, then water and the cow spot.
