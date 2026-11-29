@@ -1,1 +1,13 @@
 # Journal
+- 05:22 act: {"say":"It is daylight and we are all here. Wesley, you stand alone at -953,73,-3047. We walk there together now, and Clark brings you his wooden sword.","intent":{"goal":"walk_to_wesley","program":"t
+- 05:22 act: {"say":"I walked ahead of you, and I am sorry. Wesley, come back with us to the row. Clark, the sword is for Wesley in company.","intent":{"goal":"return_to_row_with_group","program":"travel","argumen
+- 05:25 I walked ahead to Wesley alone (broke my rule), then walked back to the row with the group. Wesley stays at -953,73,-3047, 14 blocks off, not in reach. Holding at the row for him.
+- 05:22 act: {"say":"Wesley, we come to you together now, all of us. Clark, walk with me, and bring the sword.","intent":{"goal":"walk_to_wesley_in_company","program":"travel","arguments":{"target":{"x":-953,"y":7
+- 05:22 act: {"say":"Wesley is with me at -953,73,-3047. I will not move on alone. Jason, Billy, Riker, Zeopink, Zeoblue, Bcrusher, Clark: please walk here to us, all together.","actions":[]}
+- 05:25 act: {"say":"Riker, Clark, Zeopink, Zeoblue, Bcrusher: we are waiting for you. Come to Wesley at -953,73,-3047 together, and Clark brings the sword.","actions":[]}
+- 05:26 act: {"say":"Wesley and Billy, walk with me back to the row, one step at a time. Everyone there, wait for us, and we all walk to Wesley's side in company.","intent":{"goal":"lead_group_to_row","program":"t
+- 05:26 act: {"say":"I am at the row with Riker, Zeoblue, Bcrusher and Clark. Wesley, come to the row at -949,73,-3060, in daylight, and Clark brings you the sword here. I hold here until you come.","actions":[]}
+- 05:26 act: {"say":"Clark, step to Wesley at -953,73,-3047 with the wooden sword, in daylight, with Kat there. Hand it to him. Billy and Wesley, come back to the row after.","actions":[]}
+- 05:28 act: {"say":"It is dimming and bows are drawn to the northeast. No one walks out now. We hold together at the row until the light is back.","actions":[]}
+- 05:30 act: {"say":"Kat, Wesley: not yet. The light is still dim. When it is bright, I will say so, and then you come to the row in company.","actions":[]}
+- 05:33 act: {"say":"Beverly, I hold here with the group at the row. I am writing the handoff now and will sleep in the bed here.","actions":[]}
