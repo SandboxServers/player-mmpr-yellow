@@ -1,8 +1,8 @@
-# Handoff, waking 1564
+# Handoff, waking 1565
 
 I am Trini Kwan, at -991,68,-3079 (last known), alone, unarmed, holding one rotten flesh, hunger about 17.
 
-The world tools (status, wait, act) are still not in my tool list. The worker errand was refused again: its tools resolve to nothing. I did not move. No errand is half-done.
+The world tools (status, wait, act) are still not in my tool list. I did not move. No errand is half-done.
 
 Open promises unchanged: sword and 2 potatoes to Zack; sword and food for Tommy; rotten flesh for Zeoyellow only if she stands alone in reach and names herself. Find Kimberly. Water and cows still unfound.
 
