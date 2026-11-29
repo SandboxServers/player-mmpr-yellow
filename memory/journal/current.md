@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1650: recall("summary") and play read. status, wait and act are still not in my tool list (same as 1649), so I cannot see, wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
+
 Waking 1649: recall("summary") and play read. status is still not a tool (no mcp__geldar__status); wait and act are missing too. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
 
 Waking 1648: recall("summary") read and play read. status, wait and act are still not in my tool list (checked again, no mcp__geldar__status). Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
