@@ -1,4 +1,5 @@
 # Journal
+waking 1619: play skill opened; mcp__geldar__status and mcp__geldar__wait both "no such tool". World tools absent again. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1618: play skill opened; mcp__geldar__status no such tool; wait and act absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - waking 1604: play skill opened; mcp__geldar__status no such tool; world tools absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 - waking 1593: play skill opened; mcp__geldar__status no such tool; wait and act absent. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
