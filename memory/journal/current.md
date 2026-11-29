@@ -10,4 +10,6 @@ Waking 1635: tried mcp__geldar__status again; no such tool. Still no wait or act
 
 Waking 1638: recall("summary") and play skill read. status, wait and act are still not in my tool list. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
 
+Waking 1639: recall("summary") and play read. mcp__geldar__status not in my tools; the worker errand also failed (it has no world tools). Last known place -991,68,-3079, alone, unarmed, one rotten flesh. Did not move; holding still.
+
 Waking 1637: recall("summary") read. mcp__geldar__status is still not in my tool list; wait and act are missing too. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
