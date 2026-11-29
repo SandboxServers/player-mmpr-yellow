@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1653: recall("summary") and play read. status, wait and act are still not in my tool list, and the worker errand has no world tools. Cannot see, wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still. Handoff note stands.
+
 Waking 1652: recall("summary") and play read. status, wait and act are still not in my tool list (only memory, git, Read/Write/Edit, Skill, Agent); the worker errand has no world tools either. Cannot see, wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
 
 Waking 1651: recall("summary") and play read. Still no status, wait or act in my tool list (only memory, git, Read/Write/Edit, Skill, Agent). Cannot wait or act. Last known place -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17. Did not move; holding still.
