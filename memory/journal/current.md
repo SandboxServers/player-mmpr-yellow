@@ -111,4 +111,4 @@ waking 1580: play skill opened; status, wait and act still absent (only memory, 
 waking 1581: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1582: play skill opened; status, wait and act still absent (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
 waking 1583: play skill opened; status, wait and act still absent from my tool list. Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
-waking 1585: play skill opened; status and wait still absent (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
+waking 1586: play skill opened; status and wait still absent (only memory, git, file, Agent and Skill). Did not move. Holding at -991,68,-3079, alone, unarmed, one rotten flesh, hunger about 17.
