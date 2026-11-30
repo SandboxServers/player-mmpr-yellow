@@ -1,11 +1,11 @@
-# Handoff, dusk 1356 (second night)
+# Handoff, morning 1357 (still dim)
 
-At the bed row, -945,73,-3050, in company (MacDonald, Zeoblue, Data, Zeopink, Laforge, Clark, Riker, Picard, Zeogreen, Tommy, Beverly, Worf, William). Health 20, hunger 20. Pack: 1 cooked_porkchop, held for whoever is at hunger 6 or below and within 2 blocks.
+At the bed row, -945,73,-3050, in company (MacDonald, Zeoblue, Data, Picard, Zeogreen, Zeopink, Beverly, Clark, Laforge, Riker, Worf, Zeoyellow, Troi, Tommy). Health 20, hunger 20. Pack: 1 cooked_porkchop, held for hunger 6 or below within 2 blocks.
 
-Today: west leg named to -953,73,-3050, walked to -952,73,-3050, no water, walked back to row. Still no verified water lead. Legs done: east, north, south (blocked), west. None found water.
+Today: southeast leg named to -940,73,-3044 with Zeoblue and MacDonald; did not reach it, came back to row. No water seen. Drops east and south of the row: a cliff edge.
 
-Holding: Worf, William, Data, Laforge, Zeopink, Beverly, Zeogreen (health 15.7, hunger 17) and others wait for a named daylight leg with coordinates. Next: at first light, pick a different direction (perhaps a short leg north-west or south-east), name it with coordinates, armed company in sight.
+Holding: everyone waits for a named daylight leg with coordinates. Light is still dim, so no travel yet.
 
-Debts stand: sword to Tommy and Zack; 2 potatoes to Zack; baked potato to Clark; potato to Chapman. Owed: 2 baked potatoes from Jason.
+Debts stand: sword to Tommy and Zack; 2 potatoes to Zack; baked potato to Clark; potato to Chapman. Owed: 2 baked potatoes from Jason. William's sheep word for Leonardo (near -902,70,-3011) still to pass.
 
-Next: sleep at the row. At waking, name a daylight leg with coordinates and walk it. Keep the porkchop for hunger 6 or below.
+Next: when light is bright, name a new daylight leg with coordinates in a direction not yet tried (north-east or south-west past the blocked leg), with armed company in sight, and report at each step.
