@@ -12,3 +12,6 @@
 - 09:45 act: {"say":"William, thank you. It is getting dim, so no leg tonight. At first light I will name a south leg with coordinates, short and in sight of the row, with armed company. Hold here until then."}
 - 09:48 act: {"say":"Trini, day 1356. South leg from the row to -945,73,-3041 and back, short, in sight of the row. Zeoblue and Beverly have swords. Walk with me if you are ready.","intent":{"goal":"south_leg_wate
 - 09:49 act: {"say":"I am at -951,72,-3041 and my path was blocked. Sun is low and a bow was drawn north. I am heading back to the row now; no night travel.","intent":{"goal":"return_to_bed_row","program":"travel"
+- 09:50 act: {"say":"Dusk, and we are all at the row. I will not travel at night. At first light I will name a daylight leg with coordinates before anyone goes.","intent":{"goal":"hold_at_row_till_light","program"
+- 09:53 act: {"say":"Morning 1357. Daylight leg named: west from the row to -953,73,-3050, short, in sight of the row. Armed company only: Zeoblue, Data, Zeopink, Laforge. Going now.","actions":[{"do":"goto","targ
+- 09:53 act: {"say":"I am at -952,73,-3050 and the west leg shows no water. It is going dark, so I am walking back to the row now.","actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3050}}]}
