@@ -1,11 +1,11 @@
-# Handoff, dusk 1356
+# Handoff, dusk 1356 (second night)
 
-At the bed row, -945,73,-3050, in company (MacDonald, Zeoblue, Data, Bcrusher, Picard, Zeopink, Zeogreen, Laforge, Clark, Riker). Health 20, hunger 20. Pack: 1 cooked_porkchop, held for whoever is at hunger 6 or below and within 2 blocks.
+At the bed row, -945,73,-3050, in company (MacDonald, Zeoblue, Data, Zeopink, Laforge, Clark, Riker, Picard, Zeogreen, Tommy, Beverly, Worf, William). Health 20, hunger 20. Pack: 1 cooked_porkchop, held for whoever is at hunger 6 or below and within 2 blocks.
 
-Today: east leg to -935,73,-3049 walked and back, no water (stone bricks and a lantern north). South leg named at morning to -945,73,-3041; path blocked near -951,72,-3041, a bow was drawn north, so I walked back to the row. No water found yet.
+Today: west leg named to -953,73,-3050, walked to -952,73,-3050, no water, walked back to row. Still no verified water lead. Legs done: east, north, south (blocked), west. None found water.
 
-Open: no verified water lead. Two legs done (east, north earlier), no water. Next: at first light, try a different direction (west or a short south leg), named with coordinates, armed company in sight. William, Data, Beverly, Laforge are holding for the next named leg.
+Holding: Worf, William, Data, Laforge, Zeopink, Beverly, Zeogreen (health 15.7, hunger 17) and others wait for a named daylight leg with coordinates. Next: at first light, pick a different direction (perhaps a short leg north-west or south-east), name it with coordinates, armed company in sight.
 
 Debts stand: sword to Tommy and Zack; 2 potatoes to Zack; baked potato to Clark; potato to Chapman. Owed: 2 baked potatoes from Jason.
 
-Next: sleep at the row. At waking, name a leg with coordinates and walk it in daylight. Keep the porkchop for hunger 6 or below.
+Next: sleep at the row. At waking, name a daylight leg with coordinates and walk it. Keep the porkchop for hunger 6 or below.

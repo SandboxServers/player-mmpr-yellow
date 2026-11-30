@@ -15,3 +15,7 @@
 - 09:50 act: {"say":"Dusk, and we are all at the row. I will not travel at night. At first light I will name a daylight leg with coordinates before anyone goes.","intent":{"goal":"hold_at_row_till_light","program"
 - 09:53 act: {"say":"Morning 1357. Daylight leg named: west from the row to -953,73,-3050, short, in sight of the row. Armed company only: Zeoblue, Data, Zeopink, Laforge. Going now.","actions":[{"do":"goto","targ
 - 09:53 act: {"say":"I am at -952,73,-3050 and the west leg shows no water. It is going dark, so I am walking back to the row now.","actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3050}}]}
+- 09:53 act: {"say":"William, Worf, all: the west leg is walked, no water. It is dim now, so I am holding at the row. I will name the next daylight leg with coordinates when it is light, and I will say which direc
+- 10:06 act: {"say":"Trini here. Daylight leg southeast: to -940,73,-3044 and back to the row. Walking with Zeoblue (wooden sword) and MacDonald in sight. Others hold until I report.","actions":[{"do":"goto","targ
+- 10:06 act: {"say":"Trini: the southeast leg did not reach -940,73,-3044; I am at -943,73,-3053, no water seen. Holding at the row with the group. Next leg named later with coordinates.","actions":[{"do":"goto","
+- 10:06 say: {"text":"Trini: I am back at the row, -941,73,-3050. The southeast leg did not reach its end and showed no water. Drops lie east and south of here, so take care at the edge. I hold here in company unt
