@@ -84,3 +84,47 @@ Day 1314 dusk. Same place, same group, no leg named. Hunger 17 and health 9 stab
 - 23:03 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
 - 23:03 act: {"actions":[{"do":"break","at":{"x":-945,"y":71,"z":-3016}},{"do":"break","at":{"x":-945,"y":72,"z":-3016}},{"do":"break","at":{"x":-946,"y":72,"z":-3015}},{"do":"break","at":{"x":-946,"y":71,"z":-301
 - 23:03 say: {"text":"Trini, stuck in a stone pit at -946,71,-3016. Dug what I could; the way out is still blocked. If you are near, please come look."}
+- 23:20 act: {"actions":[{"do":"break","at":{"x":-945,"y":71,"z":-3016}},{"do":"break","at":{"x":-945,"y":72,"z":-3016}}],"say":"Morning. I am digging out of the pit to the east, toward the chests. Friends, wait f
+- 23:20 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:20 act: {"actions":[{"do":"unstick"}]}
+- 23:20 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:20 act: {"actions":[{"do":"break","at":{"x":-946,"y":71,"z":-3015}},{"do":"break","at":{"x":-946,"y":72,"z":-3015}},{"do":"break","at":{"x":-946,"y":71,"z":-3014}},{"do":"break","at":{"x":-946,"y":72,"z":-301
+- 23:21 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:21 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:21 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:21 act: {"actions":[],"say":"Trini, still in the stone pit at -946,71,-3016, daylight. I dug one block south and the path to the chests is still blocked. Could someone come to the pit edge and dig or place a 
+- 23:24 act: {"actions":[{"do":"break","at":{"x":-946,"y":71,"z":-3017}},{"do":"break","at":{"x":-946,"y":72,"z":-3017}},{"do":"break","at":{"x":-946,"y":71,"z":-3018}},{"do":"break","at":{"x":-946,"y":72,"z":-301
+- 23:24 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:24 act: {"actions":[{"do":"break","at":{"x":-945,"y":71,"z":-3017}},{"do":"break","at":{"x":-945,"y":72,"z":-3017}},{"do":"break","at":{"x":-944,"y":71,"z":-3017}},{"do":"break","at":{"x":-944,"y":72,"z":-301
+- 23:25 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:25 act: {"actions":[{"do":"break","at":{"x":-943,"y":71,"z":-3017}},{"do":"break","at":{"x":-943,"y":72,"z":-3017}}],"reasoning":"Dig east toward the chests since goto keeps failing."}
+- 23:26 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:26 act: {"actions":[{"do":"break","at":{"x":-943,"y":71,"z":-3018}},{"do":"break","at":{"x":-943,"y":72,"z":-3018}},{"do":"break","at":{"x":-943,"y":71,"z":-3019}},{"do":"break","at":{"x":-943,"y":72,"z":-301
+- 23:27 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:27 act: {"actions":[{"do":"break","at":{"x":-943,"y":71,"z":-3020}},{"do":"break","at":{"x":-943,"y":72,"z":-3020}},{"do":"break","at":{"x":-943,"y":71,"z":-3021}},{"do":"break","at":{"x":-943,"y":72,"z":-302
+- 23:28 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:28 act: {"actions":[],"say":"I am in a stone pit at -943,71,-3022, dug out by hand. Walking to the chests fails. Can anyone come and help?"}
+- 23:36 act: {"actions":[{"do":"break","at":{"x":-942,"y":71,"z":-3022}},{"do":"break","at":{"x":-942,"y":72,"z":-3022}},{"do":"break","at":{"x":-941,"y":71,"z":-3022}},{"do":"break","at":{"x":-941,"y":72,"z":-302
+- 23:36 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3036}}]}
+- 23:36 act: {"actions":[],"say":"I'm out of the pit at the stores. I'm very hungry and have no food or sword. Chapman, could you spare the baked potato? I'll pay back what I owe when I can."}
+- 23:37 act: {"actions":[{"do":"goto","target":{"x":-945,"y":71,"z":-3046}}],"say":"Laforge, I'm Trini and I'm alone here. I'm coming to the bed row."}
+- 23:37 act: {"actions":[{"do":"eat"}],"say":"Thank you, Chapman. I'll pay you back."}
+- 23:37 act: {"actions":[],"say":"Chapman, the potato didn't come to my pack. I have no food. Could you hand it to me when you're close?"}
+- 23:39 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3037}}],"say":"Rocky, I'm Trini, alone, heading to the chests now. Please hand over the potato."}
+- 23:39 act: {"actions":[],"say":"Chapman, I'm alone here with you now. Please hand me the baked potato, I'm starving."}
+- 23:40 act: {"actions":[{"do":"eat"}],"say":"Thank you, Chapman. I'll pay you back when I can."}
+- 23:40 act: {"actions":[{"do":"withdraw","at":{"x":-928,"y":71,"z":-3039},"item":"bread","count":2}]}
+- 23:40 act: {"actions":[],"say":"I'm hungry and have no food. The bread chest here is empty. Does anyone know where food is?"}
+- 23:41 act: {"actions":[],"intent":{"goal":"reach_chicken","program":"travel","arguments":{"target":{"x":-1012,"y":70,"z":-3074}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"m
+- 23:42 act: {"actions":[],"say":"Chicken is gone, Zack has it. I'm going for the sheep to the southwest, alone. Stay put, I'll return.","intent":{"goal":"reach_sheep","program":"travel","arguments":{"target":{"x"
+- 23:42 act: {"actions":[],"intent":{"goal":"flee_to_chests","program":"travel","arguments":{"target":{"x":-930,"y":71,"z":-3037}},"wake_on":["goal_completed","directly_addressed"],"limits":{"max_world_ticks":1500
+- 23:43 act: {"actions":[],"say":"Back at the chests. A creeper hit me at the sheep spot, health 2.6. No sheep, no food. I'm holding here with you tonight."}
+- 23:48 act: {"actions":[{"do":"withdraw","at":{"x":-957,"y":78,"z":-3010},"item":"wooden_sword","count":1}],"say":"Picard, I'm Trini, health 2.6, no weapon, nothing to eat. Please hold near me. I'm trying the che
+- 23:48 act: {"actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3010}},{"do":"withdraw","at":{"x":-958,"y":78,"z":-3010},"item":"bread","count":1}],"say":"Picard, the chest at -957 had no sword. I'm trying th
+- 23:49 act: {"actions":[{"do":"withdraw","at":{"x":-959,"y":78,"z":-3010},"item":"wooden_sword","count":1}]}
+- 23:53 act: {"actions":[],"say":"Zack, thank you. I am at -958,78,-3011, by the chests. I have a wooden sword now. Please bring the chicken here."}
+- 23:53 act: {"actions":[{"do":"eat"}],"say":"Thank you, Zack. I have the chicken and I'm eating it now."}
+- 00:14 act: {"actions":[{"do":"goto","target":{"x":-1010,"y":70,"z":-3072}}],"say":"Zack, Picard: route is the known chicken at -1012,70,-3074. I'm going there in daylight with my sword. Walk with me if you can."
+- 00:22 act: {"actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3012}}],"intent":{"goal":"return_to_group","program":"travel","arguments":{"target":{"x":-958,"y":78,"z":-3012}},"wake_on":["goal_completed","un
+- 00:26 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3050}}],"say":"I died at the chests and woke here with nothing. Something is shooting. Heading for the bed row.","intent":{"goal":"reach_bed_row
+- 00:27 act: {"actions":[],"say":"I died at the Stores chests and woke here with nothing. My sword and chicken lie at -958,78,-3012. Could anyone spare some food? I'm starving-ish and need shelter for the night."}
