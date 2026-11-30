@@ -1,11 +1,11 @@
-# Handoff, dusk 1353
+# Handoff, dusk 1354
 
-At the bed row, -946,73,-3047, in company with Tommy, Zeopink, Clark, Laforge, MacDonald, Data, Bcrusher, Zeogreen, Worf, Zeoyellow and others. Health 20, hunger 20. Pack: 1 cooked_porkchop, held for whoever is at hunger 6 or below and within 2 blocks.
+At the bed row, -946,73,-3047, in company with Laforge, Clark, Zeogreen, Picard, Bcrusher, Zeopink, Zeoblue, MacDonald, Tommy, Data. Health 20, hunger 20. Pack: 1 cooked_porkchop, held for whoever is at hunger 6 or below and within 2 blocks.
 
-Today: walked the group in daylight to the stores at -928,71,-3040 and back. Stores signs read Bread and Cooked Beef. Chest contents not yet read.
+Today: explore leg north to about -945,79,-3095 in daylight, alone for a while, heard a bow to the north. Walked back to the row. No water seen.
 
-Open: no verified water lead. Debts stand: sword to Tommy and Zack (I have none yet); 2 potatoes to Zack; baked potato to Clark; potato to Chapman. Owed: 2 baked potatoes from Jason.
+Open: no verified water lead. Debts stand: sword to Tommy and Zack (none yet); 2 potatoes to Zack; baked potato to Clark; potato to Chapman. Owed: 2 baked potatoes from Jason.
 
-Requests waiting: Laforge, Zeopink, Worf, Zeoyellow want to be named on a daylight leg with coordinates. Clark asked for a daylight leg for food.
+Requests waiting: Riker (William) and others want a named daylight leg with coordinates. Do not name one until water is verified.
 
-Days since sleep: 1. Going to bed at the row at night.
+Days since sleep: 1. Sleeping at the row tonight, in company. No night travel.
