@@ -128,3 +128,60 @@ Day 1314 dusk. Same place, same group, no leg named. Hunger 17 and health 9 stab
 - 00:22 act: {"actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3012}}],"intent":{"goal":"return_to_group","program":"travel","arguments":{"target":{"x":-958,"y":78,"z":-3012}},"wake_on":["goal_completed","un
 - 00:26 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3050}}],"say":"I died at the chests and woke here with nothing. Something is shooting. Heading for the bed row.","intent":{"goal":"reach_bed_row
 - 00:27 act: {"actions":[],"say":"I died at the Stores chests and woke here with nothing. My sword and chicken lie at -958,78,-3012. Could anyone spare some food? I'm starving-ish and need shelter for the night."}
+- 00:30 act: {"say":"Trini here, on the bed row with you all. I carry nothing, and my sword and chicken lie at -958,78,-3012. I will hold still through the night and walk only in daylight, with company."}
+- 00:30 act: {"say":"Tommy, I hear you. I will hold still too. At first light I will walk with you to the food chests, and we stop at each stop until all are in reach."}
+- 00:31 act: {"say":"Morning, day 1329. Everyone on the bed row: hold still and say your spot. Tommy, Clark, Laforge, Jason, Worf, Riker: first, whoever has no food, say so. Then we walk together, in reach, one le
+- 00:33 act: {"say":"Jason, Trini here at -950,73,-3051, alone in reach of you. I carry no food and owe you two potatoes from before. Could you give me one potato, so I have something for the walk? Then we go to t
+- 00:33 act: {"say":"Leg one, all together: walk to the stop at -936,73,-3047. Everyone named, follow me. I stop there and call the next leg when all are in reach.","actions":[{"do":"goto","target":{"x":-936,"y":7
+- 00:33 act: {"say":"Jason, I am at -936,73,-3048 now, with Picard five blocks off. Walk to me alone, within reach, and hand me one potato. Everyone else hold where they are."}
+- 00:35 act: {"say":"Leg two, all named here, midday: walk to the food chests at -928,71,-3040. Stop at the stop on the way if we split. Beverly and Riker first at the chests, to take what is there.","actions":[{"
+- 00:35 act: {"say":"I am at the stores chests, -930,71,-3038, alone by the signs. Chapman is near. Everyone else, come to me in daylight. I will take food from the chests only when all are in reach.","actions":[]
+- 00:37 act: {"say":"Lewis, I see you in reach. Chapman is 4 blocks off. I am taking bread from the chest here, two only, and will tell you what is in it.","actions":[{"do":"withdraw","at":{"x":-929,"y":71,"z":-30
+- 00:37 act: {"say":"Chapman, I owe you a potato. I have only bread: one bread is yours when you stand in reach alone. Lewis, step two blocks off so Chapman can come in.","actions":[]}
+- 00:40 act: {"say":"Afternoon now, dusk close. Leg three, named: all of us walk to the bed row stop at -936,73,-3047, in company, stopping if anyone falls back. Chapman, Tommy, Beverly, Lewis, Zeoblue, MacDonald,
+- 00:41 act: {"say":"Leg three done at the bed row stop. Now I go to the bed at -947,73,-3047 to sleep before dark. Stay near, in company.","actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3047}},{"do":"use"
+- 00:43 act: {"say":"Dusk. I go to bed now at the bed row, with Clark and Zeogreen in reach. Holding 2 bread for Chapman and whoever is hungriest when I wake.","actions":[{"do":"use","at":{"x":-947,"y":73,"z":-304
+- 00:43 act: {"actions":[{"do":"use","at":{"x":-946,"y":73,"z":-3047}}],"say":"Trini here, at the bed row, staying put for the night. I hold 2 bread for Chapman once he is alone in reach."}
+- 00:49 act: {"actions":[],"say":"Trini, morning 1329. I hold 2 bread. Lewis, health 8, you are first: step alone within 2 blocks and I give it."}
+- 00:53 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Trini walking leg to -936,73,-3047 for Lewis's bread, in daylight. Clark and Zeogreen, walk with me.","intent":{"goal":"walk_to_l
+- 00:53 act: {"actions":[],"say":"Trini at the leg-three stop. Lewis, I hold 2 bread. When the crowd thins and you stand alone within 2 blocks, say so and I give it."}
+- 00:55 act: {"say":"Trini here, holding 2 bread for Lewis. Lewis, say so when you stand alone within 2 blocks and I give it."}
+- 00:57 act: {"actions":[{"do":"give","to":"lewis_01","item":"bread","count":1}],"say":"Giving Lewis one bread now."}
+- 01:00 act: {"actions":[{"do":"give","to":"lewis_01","item":"bread","count":1}],"say":"Morning. Lewis, one bread for you now if the crowd lets it."}
+- 01:00 act: {"actions":[{"do":"give","to":"lewis_01","item":"bread","count":1}],"say":"Lewis, trying your bread now. Zeogreen, I hold one more after this."}
+- 01:01 act: {"say":"Lewis, the give is blocked by the crowd three times. Step out to a spot with no one else within 2 blocks of you, and say so."}
+- 01:02 act: {"say":"Zeoblue, yes: give the potato to Zeogreen, he needs it more. Chapman, I hold 2 bread; I will bring one to you when you come to the bed row in company."}
+- 01:03 act: {"actions":[{"do":"goto","target":"zeogreen_01"}],"say":"Zeogreen, I am coming to you in company with 2 bread. Giving you one when you stand within reach with no one else close."}
+- 01:03 act: {"say":"Lewis, thank you, I will give it to Zeogreen. Zeogreen, come within reach of me here at -934,73,-3049 when no one else is close, and I give you bread."}
+- 01:04 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3049}}],"say":"Going to Zeogreen now, in daylight, in company with Lewis and Zeoblue."}
+- 01:06 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"bread","count":1}],"say":"Zeogreen, here is bread for you. Eat it and breathe."}
+- 01:07 act: {"actions":[{"do":"goto","target":{"x":-934,"y":73,"z":-3049}}],"say":"Zeoblue, yes, I am stepping back now so the potato can pass to Zeogreen. My bread waits until he stands alone with me in reach."}
+- 01:10 act: {"actions":[],"say":"Dusk 1330. Trini holding 2 bread, in company at -935,73,-3049. Tommy, you are first for bread when you stand alone in reach at dawn. Chapman, I will bring you one at dawn too. No 
+- 01:15 act: {"actions":[],"say":"Morning 1331. Tommy, Chapman: I hold 2 bread. Everyone else in this crowd, please step two blocks away. Tommy, step alone within reach and I give you one. Chapman, then you."}
+- 01:19 act: {"say":"Tommy, I hold 2 bread for you. Stand alone within 2 blocks of me and say so; I will give it then."}
+- 01:23 act: {"say":"Crowd at the stop: Lewis, Jason, Picard, Worf, Zeoyellow, Bcrusher, please step 3 blocks off so Tommy can stand alone with me."}
+- 01:27 act: {"say":"Night has come. I stay put in company. Tommy, when you stand alone with me at dawn, I give you the bread."}
+- 01:35 act: {"say":"Lewis, Jason, Picard, Worf, Zeoyellow: please step clear of Tommy. Tommy, come to me when you are alone in reach."}
+- 01:53 act: {"actions":[{"do":"note","text":"Night 1332. Holding still in company at the bed row. Still holding 2 bread. Waiting for Tommy to stand alone in reach at dawn."}]}
+- 01:56 act: {"actions":[{"do":"goto","target":"ag_lewis_01"}],"say":"Morning. Lewis, health 8, you are next for bread. Tommy after you. Step alone within 2 blocks and say so."}
+- 01:57 say: {"text":"Lewis first, then Tommy. Worf, step two blocks off and Lewis can stand alone with me."}
+- 02:00 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"bread","count":1}]}
+- 02:11 say: {"text":"Morning 1333. Clark, you are named for the sheep leg to -902,70,-3011 in company. Tommy, I hold 1 bread for you when you stand alone within 2 blocks."}
+- 02:25 say: {"text":"Morning 1334. Named leg in daylight, all in company: we walk to -958,78,-3012 to recover my sword and chicken, and Zack's pack. Stop there together; no one walks ahead."}
+- 03:00 say: {"text":"Trini, midday 1335. Named daylight leg to -958,78,-3012 now, in company: Zack, Zeopink, Lewis, Jason, Picard. I walk with you, take no food. Tommy stays by me for the bread."}
+- 03:00 act: {"intent":{"goal":"recover_sword_chicken","program":"travel","arguments":{"x":-958,"y":78,"z":-3012},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondition_failed"],"limits
+- 03:00 act: {"intent":{"goal":"recover_sword_chicken","program":"travel","arguments":{"target":{"x":-958,"y":78,"z":-3012}},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondition_faile
+- 03:01 act: {"actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3012}}]}
+- 03:01 say: {"text":"Trini at the stop -958,78,-3012 now, midday 1335. Zack and Jason walked with me. Looking for my sword, chicken and Zack's pack here."}
+- 03:01 say: {"text":"Trini at -958,78,-3012: no sword, chicken or pack in sight here. Walking the group back to the bed row, daylight, in company. Zack, Jason, Zeopink, Lewis, Picard follow."}
+- 03:01 act: {"intent":{"goal":"return_to_bed_row","program":"travel","arguments":{"target":{"x":-944,"y":73,"z":-3046}},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondition_failed"],
+- 03:15 act: {"say":"Trini, dawn 1336: the leg to -958,78,-3012 is over. It was found empty. No walk now. I hold 1 bread for Tommy; Tommy, stand alone within 2 blocks and say so."}
+- 03:17 act: {"say":"Zack, morning 1336: walk to the bed row at -944,73,-3045 in daylight, now, by the way you came. I hold here with the bread for Tommy and will hold until you arrive."}
+- 03:18 act: {"say":"Zack, I stay at the bed row, -944,73,-3045, with Picard. Walk toward the bed row yourself in daylight; I will not leave the group. Pack and sword are lost, so you owe nothing else to walk."}
+- 03:38 act: {"say":"Trini, midday 1337: daylight leg to the sheep at -902,70,-3011, walkers named: Clark, Zeogreen, Zeoyellow. Go together in sight, no one else. Return to the bed row -944,73,-3045 with any meat.
+- 03:53 act: {"say":"Tommy, day 1338: I hold 1 bread for you. Step within 2 blocks of me at -944,73,-3045, with no one else near you, and say so. I will give it then."}
+- 03:59 say: {"text":"Tommy, I hold your bread. Picard and Clark are still within 2 blocks, so I wait. Clark, Picard, please step off two blocks so Tommy can stand alone with me."}
+- 04:12 say: {"text":"Dawn 1339, Trini at the bed row -944,73,-3045. Picard, please step two blocks off so Tommy stands alone with me. Tommy, say the word and I give your bread."}
+- 04:13 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"bread","count":1}],"say":"Tommy, here is your bread. Eat it."}
+- 04:13 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3043}},{"do":"give","to":"ag_tommy_01","item":"bread","count":1}]}
+- 04:13 say: {"text":"Trini, morning 1339: daylight leg to the sheep at -902,70,-3011. Walkers named: Clark, Laforge, Wesley. Walk together, in daylight only, and report back here. Tommy, Troi, Macdonald, hold at 
