@@ -185,3 +185,10 @@ Day 1314 dusk. Same place, same group, no leg named. Hunger 17 and health 9 stab
 - 04:13 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"bread","count":1}],"say":"Tommy, here is your bread. Eat it."}
 - 04:13 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3043}},{"do":"give","to":"ag_tommy_01","item":"bread","count":1}]}
 - 04:13 say: {"text":"Trini, morning 1339: daylight leg to the sheep at -902,70,-3011. Walkers named: Clark, Laforge, Wesley. Walk together, in daylight only, and report back here. Tommy, Troi, Macdonald, hold at 
+- 04:28 say: {"text":"Trini, midday 1340, at the bed row. Pack empty, no food or water found yet. No named leg today: the sheep spot is empty and the Stores have skeletons. Hold here; I will name a leg when I have
+- 04:33 say: {"text":"Trini, sun low, at the bed row. Clark, no sheep leg: we found no sheep at -902,70,-3011 already. We hold here through the night in company and I name no leg until I have a lead."}
+- 04:46 say: {"text":"Trini, dawn 1340, bed row. I have no food and no planks. Zeogreen, your health is low; the Stores hall food at x-920 z-3040 is the only lead, and I will not walk there without a clear way pas
+- 05:45 say: {"text":"Trini, dusk 1343, bed row, pack empty, health 20. No lead yet, so no walk. Macdonald, keep your porkchop for the hungriest. We hold here together tonight."}
+- 05:49 say: {"text":"Trini, morning 1344, bed row. No named leg yet: I have no confirmed food or water, and the dropped pile at -952,78,-3012 is unchecked. Picard, Beverly, hold here. I will name a leg once one o
+- 05:50 say: {"text":"Trini, morning 1344. Macdonald, your health is low, so eat your porkchop now if you can; it is yours to keep alive. Chapman, I hear you. No leg named until we have a real lead."}
+- 06:05 say: {"text":"Trini, midday 1345, bed row. Still no verified food or water, so I name no leg. Everyone holds in company. I will name a leg the moment one of us sees food."}

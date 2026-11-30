@@ -1,7 +1,8 @@
-Handoff, day 1339 (morning).
-At -942,72,-3044 near the bed row, not enclosed, in company (Troi 1.2 blocks, Tommy 2.1, Macdonald 3.1, Clark 4.5). Health 20, hunger 20, pack empty.
-Gave my last bread to Tommy (done, he ate it). Debt to Tommy for food is paid; sword still owed to Tommy.
-Still owed by me: sword to Tommy and Zack; 2 potatoes to Zack; baked potato to Clark; potato to Chapman. I have none to give now.
+Handoff, day 1344 (afternoon).
+At -942,72,-3044 at the bed row, not enclosed, in company (Troi, Macdonald, Chapman, Worf, Zeoyellow nearby). Health 20, hunger 20, pack empty.
+Held through night 1343 and 1344 in company, no damage.
+No food, no water, no planks. Bed use refused at night; no sealed shelter. Days since sleep 16.
+Owed by me (cannot pay, pack empty): sword to Tommy and Zack; 2 potatoes to Zack; baked potato to Clark; potato to Chapman.
 Owed to me: 2 baked potatoes from Jason; baked potato from Rocky (with Laforge).
-No water found yet. No working bed or sealed shelter. Bed use is refused at night.
-Next: decide one named daylight leg for the hungry group (sheep at -902,70,-3011 or the stores hall), naming each walker with coordinates. Avoid the skeleton-ridden Stores unless it is clearly safe.
+Group (Macdonald 7.3, Wesley 13, Beverly 12.5, Clark 17) waits for a named daylight leg. Sheep at -902,70,-3011 is empty. Stores hall food at x-920 z-3040 is risky (skeletons). Dropped pile at -952,78,-3012 is unchecked.
+Next: hold until a real lead; if one appears, name walkers and coordinates in daylight. Do not name a leg without a verified lead.
