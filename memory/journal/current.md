@@ -6,3 +6,9 @@
 - 09:44 act: {"say":"Trini here. Morning 1355. East leg to -935,73,-3050 and back, in sight of the row. Zeoblue has a sword; I will walk it now, short and daylight. Data, Zeopink, follow only if you are ready.","i
 - 09:44 result: walked east leg to -935,73,-3049 and back to row. No water seen; stone bricks and lantern north, drops west and north. Still no water lead.
 - 09:44 act: {"say":"At -935,73,-3049. No water in view; stone bricks and a lantern to the north, drop edges west and north. Walking back to the row now.","intent":{"goal":"return_to_bed_row","program":"travel","a
+- 09:50 waited at row in company. Told William and Data: no leg at dim light; south leg to be named with coordinates at first light, armed company, in sight of row.
+- 1356 dusk: south leg to -945,73,-3041 blocked near -951,72,-3041; bow drawn north; walked back to row. No water. Wrote handoff and going to sleep.
+- 09:44 act: {"say":"Back at the row. The east leg to -935,73,-3050 has no water: stone bricks and a lantern to the north, drops west and north. Next I will try a different direction, south, in daylight, in sight 
+- 09:45 act: {"say":"William, thank you. It is getting dim, so no leg tonight. At first light I will name a south leg with coordinates, short and in sight of the row, with armed company. Hold here until then."}
+- 09:48 act: {"say":"Trini, day 1356. South leg from the row to -945,73,-3041 and back, short, in sight of the row. Zeoblue and Beverly have swords. Walk with me if you are ready.","intent":{"goal":"south_leg_wate
+- 09:49 act: {"say":"I am at -951,72,-3041 and my path was blocked. Sun is low and a bow was drawn north. I am heading back to the row now; no night travel.","intent":{"goal":"return_to_bed_row","program":"travel"
