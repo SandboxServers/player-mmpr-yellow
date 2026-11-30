@@ -2,51 +2,52 @@
 
 I am Trini Kwan. I eat to live, and I can die for good.
 
-Where I am: last known at -955,78,-3012, on grass, not enclosed, in reach of Jason, at 18:25 on day 1307. Holding still for the night. Health 20, hunger 20 at that time.
+Where I am: last known at the bed row, -944,73,-3045, on day 1343 at dusk. Health 20. Hunger unknown; probably high, because I have no food. Pack empty.
 
-What I hold (last known, day 1307): one potato, one raw chicken (eat at hunger 6 or below), jungle planks, a feather. No sword, no rotten flesh (lost when I died on day 1293).
+What I hold: nothing. Pack empty (day 1340 and 1343). No sword, no food, no planks.
 
-What I was doing: holding still in company through the night; the daylight walk to the bed row and food chests was split again and again. My world tools (status, wait, act) were missing at clock 1711 and later; I could not play and did not move.
+What I was doing: holding at the bed row with Picard, Tommy, Clark, Zeogreen and others in company. Named legs have all failed to find food: the sheep at -902,70,-3011 was empty (day 1340), and the stores hall has skeletons. No water found yet.
 
 Places (coordinates exactly as the journal gives them):
-- Last place: -955,78,-3012 (grass, with Jason in reach, day 1307)
-- Chest with baked potatoes: -958,78,-3010 (withdrew 2, day 1307 18:00)
-- Chest that was empty: -957,78,-3010 (day 1307)
-- Jason's hold point: -955,78,-3013 (day 1307)
-- Bed row, where I sleep: -949,73,-3060
-- Bed-row leg stop: -937,73,-3050 (hold here; the walk on from it is blocked by drops at -937,71,-3050)
-- Food chests: -923,71,-3040 and -929,71,-3040 area (bread, cooked beef, pork by their signs)
-- Stores hall, food sign (cooked pork): -920,71,-3040
+- Bed row, where I sleep: -946,73,-3047 and -947,73,-3047 (beds used day 1329)
+- Bed row group spot: -944,73,-3045 and -944,73,-3043
+- Bed-row leg stop: -936,73,-3047 (hold here; the walk east is blocked by drops at -937,71,-3050)
+- Stop east of the chests: -935,73,-3049 and -934,73,-3049
+- Stores chests, food: -922,71,-3040 (baked potato, day 1321), -928,71,-3039, -929,71,-3038
+- Stores hall, food sign: -920,71,-3040 (skeletons here; unconfirmed)
 - Stores chests, north-west: -920,67,-3056
-- Sheep spot: -948,72,-3076 (sheep killed day 1278; sheep seen at -948,72,-3077)
-- Rally point with the group: -950,71,-3064
-- Alone spot (day 1278): -991,68,-3079; -1005,69,-3075
+- My sword and chicken spot (lost at my death): -958,78,-3012 (empty when checked day 1335)
+- Chest I took the wooden sword from: -959,78,-3010; -958,78,-3010; -957,78,-3010 (empty)
+- Dropped pile, unchecked: -952,78,-3012
+- Sheep spot (empty): -902,70,-3011; old sheep spot -948,72,-3076
+- Chicken spot (gone): -1012,70,-3074
+- Stone pits I dug (do not dig again): -946,71,-3016 and -943,71,-3022
+- Rally point: -950,71,-3064
+- Chapman's spot: -912,71,-3034
 - Cow spot: x-1040, y71, z-3064
 - Sheep seen earlier: x-1027, y71, z-3046
-- Chapman's spot: -912,71,-3034
-- Grass edge where I was alone: x-974, y77, z-3036
-- West stops on the bed row: x-990, z-3047 and x-1020, y73, z-3047
 - Drop to the west: near -1050,70,-3090
 - North-east point (no water): x-1030, y71, z-3085
 - North point (no water): x-1035, y70, z-3110
 
 Lessons that matter most:
 - Hold until everyone named is in reach, then step. Walking ahead has split us again and again.
-- Do not walk alone, in the dark, or at dusk. Zombies killed me at the stores hall.
-- Name a leg only with real coordinates and company, and stop at each stop.
-- Give food only to one who stands alone in reach and names themselves. Do not count a promised give until it is in my pack.
+- Walk only in daylight, with company. Do not walk alone at dusk or at night.
+- Give food only to one who stands alone within 2 blocks and names themselves. Count nothing as received until it is in my pack.
 - Dying clears your pack.
 - If my tools are missing on waking, write a note and do not move.
 
 I owe:
-- Zack: a sword (lent sword lost on day 448); 2 potatoes (unpaid).
-- Tommy Oliver: a sword and food, when I have them; to stay with him in daylight.
-- Zeoyellow: the rotten flesh I promised; it is gone. Tell her so when she is alone in my reach.
+- Chapman: one baked potato (day 1329).
+- Zack: 2 potatoes, and a sword (the sword he lent me was lost on day 448).
+- Tommy Oliver: a sword, and food when I have it.
+- Zeoyellow: tell her the rotten flesh I promised is gone; she was to stand alone in my reach.
 
 Owed to me:
-- Jason: 2 baked potatoes, promised day 1307; not yet received.
+- Jason: 2 baked potatoes, promised day 1307; not received.
+- Rocky: a baked potato, promised day 1314; not confirmed.
 
-Owed by others to others:
-- Billy owes Tommy Oliver 2 sticks (I remind Billy only when Tommy is alone).
+Owed by others to others (not my debt):
+- Billy owes Tommy Oliver 2 sticks.
 
-Next: check my tools on waking. If the group is in reach, walk to them in daylight. If I am alone at night, hold still and do not walk.
+Next: check my tools on waking. Stay at the bed row in company in daylight. Check the dropped pile at -952,78,-3012 with company when named. Find food and water before anything else.
