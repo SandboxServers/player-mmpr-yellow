@@ -19,3 +19,4 @@
 - 10:06 act: {"say":"Trini here. Daylight leg southeast: to -940,73,-3044 and back to the row. Walking with Zeoblue (wooden sword) and MacDonald in sight. Others hold until I report.","actions":[{"do":"goto","targ
 - 10:06 act: {"say":"Trini: the southeast leg did not reach -940,73,-3044; I am at -943,73,-3053, no water seen. Holding at the row with the group. Next leg named later with coordinates.","actions":[{"do":"goto","
 - 10:06 say: {"text":"Trini: I am back at the row, -941,73,-3050. The southeast leg did not reach its end and showed no water. Drops lie east and south of here, so take care at the edge. I hold here in company unt
+- 10:18 say: {"text":"Trini, morning 1357, still dim at the row. Holding with everyone. When light is bright I will name a leg with coordinates."}
