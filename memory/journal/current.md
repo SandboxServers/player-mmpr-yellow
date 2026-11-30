@@ -32,3 +32,33 @@ Day 1345 dusk. Holding at the bed row -942,72,-3044 in company. Health 20, hunge
 - 07:13 say: {"text":"Stores: I hold 1 beef and 2 cooked pork. Hungry ones, Wesley and Beverly first: come within 2 blocks of -927,71,-3041 by daylight and name yourself."}
 - 07:15 say: {"text":"Afternoon 1348: I walk now to the bed row, to -941,72,-3043, in company, with food for Wesley and Beverly. Name yourselves when you are in reach."}
 - 07:15 act: {"actions":[{"do":"goto","target":{"x":-941,"y":72,"z":-3043}}]}
+- 07:22 say: {"text":"Morning 1348, Trini at the bed row. Adam (health 15.7) and Clark (hunger 16): come within 2 blocks of me and name yourselves. I hold 2 cooked pork and 1 beef for you."}
+- 07:23 say: {"text":"Chapman: I do not know which beds are claimed. Try the far end, white bed at -957,73,-3047, and if someone is there, take the next one west. Say when you have it."}
+- 07:24 act: {"actions":[{"do":"goto","target":"ag_zeogreen_01"},{"do":"give","to":"ag_zeogreen_01","item":"cooked_porkchop","count":1}]}
+- 07:24 act: {"actions":[{"do":"goto","target":{"x":-944,"y":72,"z":-3045}}],"say":"Adam, I am coming to you at -944,72,-3045 with the pork. Stay where you are and say when you see me."}
+- 07:24 say: {"text":"Adam, I am at -944,73,-3045 with the pork. I cannot see you yet. Come within 2 blocks of me and say so."}
+- 07:28 act: {"actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3046}},{"do":"give","to":"ag_zeogreen_01","item":"cooked_porkchop","count":1}]}
+- 07:28 say: {"text":"Adam, I cannot see you from here, and dusk is coming. I hold the pork and the beef for you. Come to me at -945,73,-3045 by first light and I will give them."}
+- 07:30 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"cooked_porkchop","count":1}]}
+- 07:31 say: {"text":"Adam has the pork. Beverly, health 12.5: come within 2 blocks of me in daylight and say your name. I hold 1 pork and 1 beef for you."}
+- 07:35 act: {"say":"Trini, morning 1349, bed row, health 20, hunger 20. Holding 1 cooked porkchop and 1 cooked beef for whoever is hungriest. Beverly, come within 2 blocks and name yourself. Clark, Worf: I will n
+- 07:37 act: {"actions":[{"do":"give","to":"Beverly","item":"cooked_beef","count":1}],"say":"Beverly, here is the cooked beef. Keep the pork until someone hungrier names themselves."}
+- 07:37 act: {"actions":[{"do":"goto","target":"Beverly"}],"say":"Beverly, I am coming to you with the beef. Stand still, please."}
+- 07:38 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3046}},{"do":"give","to":"Beverly","item":"cooked_beef","count":1}],"say":"Beverly, I am stepping to you now with the beef."}
+- 07:38 act: {"actions":[],"say":"Beverly, my step did not move me, so I stay where I am. Please come within 2 blocks of me at -946,73,-3045 and I will hand you the beef."}
+- 07:41 act: {"actions":[{"do":"give","to":"bcrusher_01","item":"cooked_beef","count":1}]}
+- 07:48 act: {"actions":[],"say":"Trini, morning 1350, bed row, health 20, hunger 20. Beverly, you are at -947,73,-3048, which is out of my sight. Step to the open side of the row so I can see you within 2 blocks,
+- 07:52 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3046}}],"say":"Beverly, I am moving one block toward you at -946,73,-3046. Wait there and I will hand you the beef."}
+- 07:55 act: {"actions":[],"say":"Beverly, I cannot see you from here past the beds. Walk to the open end of the row at -944,73,-3045, beside me, and I will hand you the beef there."}
+- 07:57 act: {"actions":[],"say":"Trini, sun low 1350. Adam, the white bed at -944,73,-3048 is free and 2 blocks from you. Take it before dark. I hold here in company with the beef and pork."}
+- 07:58 act: {"actions":[{"do":"give","to":"wcrusher_01","item":"cooked_beef","count":1}],"say":"Beverly, here is the cooked beef. Eat it when your hunger nears 6."}
+- 07:58 act: {"actions":[],"say":"Adam, please step 3 blocks off so Beverly and I are alone within 2 blocks. Beverly, I will hand the beef as soon as he is clear."}
+- 08:00 say: {"text":"Beverly, the beef is yours. Adam is beside you, so I will step toward you and give it once no one else is within 2 blocks."}
+- 08:01 act: {"actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3045}},{"do":"give","to":"wcrusher_01","item":"cooked_beef","count":1}],"say":"Morning. Beverly, the beef is handed to you now."}
+- 08:01 say: {"text":"The beef is with Beverly. I still hold one porkchop. Whoever is hungriest, name yourself and come within 2 blocks."}
+- 08:02 say: {"text":"Adam, you already hold a porkchop from me. Keep it for your own hunger. Data, I hold my last porkchop until someone is hungry and within 2 blocks."}
+- 08:03 say: {"text":"Clark, I have no verified leg to the south-west yet. Water is not found, so I name no route. I will tell you the moment I have a lead."}
+- 08:04 say: {"text":"Beverly at -947,73,-3048: I hold the last porkchop for you. Step within 2 blocks, name your hunger, and it is yours."}
+- 08:16 say: {"text":"Clark, I will scout one short leg south-west in daylight and come back with what I find. Stay at the row."}
+- 08:16 act: {"intent":{"goal":"scout_water_leg","program":"explore","arguments":{"legs":1,"leg_blocks":16,"avoid_water":false},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_
+- 08:17 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3045}}],"say":"A bow was drawn to the north on my leg, so I am walking back to the row. No water found on that leg."}
