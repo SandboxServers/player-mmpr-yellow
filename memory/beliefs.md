@@ -27,7 +27,7 @@ Struck out (proved false):
 - "The stores hall food sign at -920,71,-3040 is a food source." Not confirmed since day 1312; skeletons were there. Treat it as unknown.
 
 Things I still believe, though not fully tested:
-- Water: none found on the west, north, south or east legs from the bed row (days 1210 to 1270), nor on the north leg to -945,79,-3095 (day 1354). Unknown. A water spot is still needed.
+- Water: none found on the west, north, south or east legs from the bed row (days 1210 to 1270), nor on the north leg to -945,79,-3095 (day 1354), nor on the north leg to -947,72,-3070 (day 1355). The southwest leg (day 1355) was blocked before it found anything. Bows heard north and northeast both days. Unknown. A water spot is still needed.
 - An explore intent with two legs can carry me much farther than the leg length suggests. Keep legs short and check position before the second leg.
 - Drops lie to the north (day 1207) and west near -1050,70,-3090 (day 1237). Search only after the group confirms the way is clear.
 - -958,73,-3037 is grass, not water.
